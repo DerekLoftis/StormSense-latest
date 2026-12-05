@@ -1,0 +1,2092 @@
+{
+ "ALEV": {
+  "action": 4,
+  "datum": "NAVD88",
+  "lid": "ALEV2",
+  "major": 12,
+  "minor": 7,
+  "mllw": {
+   "action": 5.351,
+   "major": 13.351,
+   "minor": 8.351,
+   "moderate": 11.351
+  },
+  "moderate": 10,
+  "name": "Four Mile Run above Highway 1 at Alexandria",
+  "units": "ft"
+ },
+ "ARPV": {
+  "action": 16,
+  "datum": "gauge",
+  "lid": "ARPV2",
+  "minor": 17,
+  "mllw": {
+   "action": 9.768,
+   "minor": 10.768
+  },
+  "name": "Appomattox River at Pocahontas",
+  "units": "ft"
+ },
+ "AXTV": {
+  "action": 2.5,
+  "datum": "NAVD88",
+  "lid": "AXTV2",
+  "major": 6.6,
+  "minor": 3.3,
+  "mllw": {
+   "action": 3.821,
+   "major": 7.921,
+   "minor": 4.621,
+   "moderate": 5.521
+  },
+  "moderate": 4.2,
+  "name": "Potomac River at Alexandria",
+  "units": "ft"
+ },
+ "BBIV": {
+  "action": 3.5,
+  "datum": "MLLW",
+  "lid": "BBIV2",
+  "major": 6,
+  "minor": 4,
+  "mllw": {
+   "action": 3.5,
+   "major": 6.0,
+   "minor": 4.0,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Long Creek Canal at Canal Road (IN MLLW)",
+  "units": "ft"
+ },
+ "BCMV": {
+  "action": 3.8,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LONV, THAV, LRBV; first flooded roads and buildings within 3 km (13949 road pieces, 6069 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.6,
+  "minor": 4.5,
+  "mllw": {
+   "action": 5.455,
+   "major": 8.255,
+   "minor": 6.155,
+   "moderate": 7.055
+  },
+  "moderate": 5.4,
+  "name": "Bypass Canal at International Parkway near Mapleton",
+  "units": "ft"
+ },
+ "BISH": {
+  "action": 3,
+  "datum": "MLLW",
+  "lid": "BISM2",
+  "major": 4.2,
+  "minor": 3.2,
+  "mllw": {
+   "action": 3.0,
+   "major": 4.2,
+   "minor": 3.2,
+   "moderate": 3.7
+  },
+  "moderate": 3.7,
+  "name": "Chesapeake Bay at Bishops Head (IN MLLW)",
+  "units": "ft"
+ },
+ "BKNV": {
+  "action": 2.6,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from HMNV, SLRV, FTMV; first flooded roads and buildings within 3 km (17810 road pieces, 3190 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.9,
+  "minor": 3.2,
+  "mllw": {
+   "action": 4.117,
+   "major": 6.417,
+   "minor": 4.717,
+   "moderate": 5.517
+  },
+  "moderate": 4.0,
+  "name": "Brick Kiln Creek near Poquoson (IN MLLW)",
+  "units": "ft"
+ },
+ "BLDM": {
+  "action": 2.9,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WADC, AXTV (the only NWS tide gauges within 25 km; this gauge's MHHW from its record against Washington Channel); no prepared roads or buildings within 3 km (Maryland; MHHW transfer only)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.1,
+  "minor": 3.8,
+  "mllw": {
+   "action": 4.337,
+   "major": 7.537,
+   "minor": 5.237,
+   "moderate": 6.337
+  },
+  "moderate": 4.9,
+  "name": "Anacostia River at Bladensburg",
+  "units": "ft"
+ },
+ "BLYV": {
+  "datum": "MLLW",
+  "estimate_basis": "NWS sets Minor, Moderate and Major only; Action estimated as Minor - 0.5 ft, the spacing NWS uses at the nearby Elizabeth River gauges",
+  "estimated": [
+   "action"
+  ],
+  "lid": "BLYV2",
+  "major": 7.5,
+  "minor": 5.5,
+  "mllw": {
+   "action": 5.027,
+   "major": 7.5,
+   "minor": 5.5,
+   "moderate": 6.5
+  },
+  "moderate": 6.5,
+  "name": "Elizabeth River at Bailey Creek near Chesapeake VA (IN MLLW)",
+  "units": "ft"
+ },
+ "BMCV": {
+  "action": 2.6,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from MNPT, PCCV, HPPV; first flooded roads and buildings within 3 km (15770 road pieces, 3447 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.2,
+  "minor": 3.2,
+  "mllw": {
+   "action": 4.416,
+   "major": 7.016,
+   "minor": 5.016,
+   "moderate": 5.816
+  },
+  "moderate": 4.0,
+  "name": "Bells Mill Creek at Bells Mill Road",
+  "units": "ft"
+ },
+ "BPAD": {
+  "action": 3.7,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WADC, AXTV, LSPV; first flooded roads and buildings within 3 km (386 road pieces, 2 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 7.0,
+  "minor": 4.0,
+  "mllw": {
+   "action": 5.129,
+   "major": 8.429,
+   "minor": 5.429,
+   "moderate": 6.929
+  },
+  "moderate": 5.5,
+  "name": "Anacostia River at Buzzard Point in Washington DC",
+  "units": "ft"
+ },
+ "BRDH": {
+  "action": 2.0,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from HMNV, FTMV, SLRV; first flooded roads and buildings within 3 km (6455 road pieces, 2078 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.3,
+  "minor": 2.5,
+  "mllw": {
+   "action": 3.626,
+   "major": 5.926,
+   "minor": 4.126,
+   "moderate": 5.026
+  },
+  "moderate": 3.4,
+  "name": "Back River at Dandy Haven Marina (VIMS gauge)",
+  "units": "ft"
+ },
+ "CBBT": {
+  "action": 4.5,
+  "datum": "MLLW",
+  "lid": "CHBV2",
+  "major": 6,
+  "minor": 5,
+  "mllw": {
+   "action": 4.5,
+   "major": 6.0,
+   "minor": 5.0,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "Chesapeake Bay at Chesapeake Bay Bridge Tunnel (IN MLLW)",
+  "units": "ft"
+ },
+ "CCHV": {
+  "action": 6.5,
+  "datum": "MLLW",
+  "lid": "CCHV2",
+  "major": 8.5,
+  "minor": 7,
+  "mllw": {
+   "action": 6.5,
+   "major": 8.5,
+   "minor": 7.0,
+   "moderate": 7.5
+  },
+  "moderate": 7.5,
+  "name": "Atlantic Coast near Anheuser Busch Coastal Res. Center (MLLW)",
+  "units": "ft"
+ },
+ "CHIV": {
+  "action": 3.5,
+  "datum": "MLLW",
+  "lid": "CHIV2",
+  "major": 6,
+  "minor": 4.5,
+  "mllw": {
+   "action": 3.5,
+   "major": 6.0,
+   "minor": 4.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Chincoteague Channel near Chincoteague Bay Inlet (IN MLLW)",
+  "units": "ft"
+ },
+ "CHVM": {
+  "action": 2.8,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WADC, AXTV (the only NWS tide gauges within 25 km; this gauge's MHHW is Washington Channel's plus 0.07 ft, data/follows.json); no prepared roads or buildings within 3 km (Maryland; MHHW transfer only)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.1,
+  "minor": 3.8,
+  "mllw": {
+   "action": 4.13,
+   "major": 7.43,
+   "minor": 5.13,
+   "moderate": 6.23
+  },
+  "moderate": 4.9,
+  "name": "Beaverdam Creek near Cheverly",
+  "units": "ft"
+ },
+ "CNRC": {
+  "action": 3.1,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from DAHL, LSPV, AXTV; first flooded roads and buildings within 3 km (62 road pieces, 24 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.0,
+  "minor": 3.7,
+  "mllw": {
+   "action": 3.791,
+   "major": 6.691,
+   "minor": 4.391,
+   "moderate": 5.191
+  },
+  "moderate": 4.5,
+  "name": "Accokeek Creek at Crow's Nest Research Center (GreenStream sensor)",
+  "units": "ft"
+ },
+ "CRAM": {
+  "action": 2.7,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WSPV, JSFV, JPHV; first flooded roads and buildings within 3 km (1773 road pieces, 383 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.4,
+  "minor": 3.2,
+  "mllw": {
+   "action": 4.044,
+   "major": 6.744,
+   "minor": 4.544,
+   "moderate": 5.444
+  },
+  "moderate": 4.1,
+  "name": "Chickahominy River at Mamanahunt",
+  "units": "ft"
+ },
+ "CRSM": {
+  "action": 3,
+  "datum": "MLLW",
+  "lid": "CRSM2",
+  "major": 5,
+  "minor": 3.5,
+  "mllw": {
+   "action": 3.0,
+   "major": 5.0,
+   "minor": 3.5,
+   "moderate": 4.0
+  },
+  "moderate": 4,
+  "name": "Chesapeake Bay above Little Annemessex River at Crisfield MD (MLLW)",
+  "units": "ft"
+ },
+ "DAHL": {
+  "action": 3,
+  "datum": "MLLW",
+  "lid": "NCDV2",
+  "major": 7,
+  "minor": 3.5,
+  "mllw": {
+   "action": 3.0,
+   "major": 7.0,
+   "minor": 3.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Upper Machodoc Creek near Dahlgren (IN MLLW)",
+  "units": "ft"
+ },
+ "DPCV": {
+  "action": 3.2,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from MNPT, PCCV, BLYV; first flooded roads and buildings within 3 km (18869 road pieces, 5280 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.6,
+  "minor": 3.6,
+  "mllw": {
+   "action": 4.857,
+   "major": 7.257,
+   "minor": 5.257,
+   "moderate": 6.257
+  },
+  "moderate": 4.6,
+  "name": "Deep Creek at Deep Creek Lock Park",
+  "units": "ft"
+ },
+ "ELGV": {
+  "action": 4.5,
+  "datum": "MLLW",
+  "lid": "ELGV2",
+  "major": 7,
+  "minor": 5,
+  "mllw": {
+   "action": 4.5,
+   "major": 7.0,
+   "minor": 5.0,
+   "moderate": 6.0
+  },
+  "moderate": 6,
+  "name": "Eastern Branch Elizabeth River at Grandy Village (IN MLLW)",
+  "units": "ft"
+ },
+ "ELZV": {
+  "action": 4.5,
+  "datum": "MLLW",
+  "lid": "ELZV2",
+  "major": 7,
+  "minor": 5,
+  "mllw": {
+   "action": 4.5,
+   "major": 7.0,
+   "minor": 5.0,
+   "moderate": 6.0
+  },
+  "moderate": 6,
+  "name": "Elizabeth River near Pinehurst in Portsmouth (IN MLLW)",
+  "units": "ft"
+ },
+ "EREV": {
+  "action": 4,
+  "datum": "NAVD88",
+  "lid": "EBRV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 5.797,
+   "major": 8.297,
+   "minor": 6.297,
+   "moderate": 7.297
+  },
+  "moderate": 5.5,
+  "name": "Elizabeth River at Route 165 in Virginia Beach",
+  "units": "ft"
+ },
+ "EZMV": {
+  "action": 4.5,
+  "datum": "MLLW",
+  "lid": "EZMV2",
+  "major": 7,
+  "minor": 5,
+  "mllw": {
+   "action": 4.5,
+   "major": 7.0,
+   "minor": 5.0,
+   "moderate": 6.0
+  },
+  "moderate": 6,
+  "name": "Elizabeth River at the Midtown Tunnel (in MLLW)",
+  "units": "ft"
+ },
+ "FEDV": {
+  "action": 9.5,
+  "datum": "gauge",
+  "lid": "FEDV2",
+  "major": 28.5,
+  "minor": 15.5,
+  "mllw": {
+   "action": 7.05,
+   "major": 26.05,
+   "minor": 13.05,
+   "moderate": 18.05
+  },
+  "moderate": 20.5,
+  "name": "Rappahannock River at Fredericksburg",
+  "units": "ft"
+ },
+ "FTMV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "FTMV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "James River (VA) at Fort Monroe (IN MLLW)",
+  "units": "ft"
+ },
+ "GTND": {
+  "action": 5.5,
+  "datum": "gauge",
+  "lid": "GTND2",
+  "major": 10,
+  "minor": 6,
+  "mllw": {
+   "action": 4.6,
+   "major": 9.1,
+   "minor": 5.1,
+   "moderate": 6.1
+  },
+  "moderate": 7,
+  "name": "Potomac River at Georgetown / Wisconsin Ave",
+  "units": "ft"
+ },
+ "HHMH": {
+  "action": 1.9,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WRVV, WCKV, YRCG; first flooded roads and buildings within 3 km (11815 road pieces, 1360 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.0,
+  "minor": 2.4,
+  "mllw": {
+   "action": 3.16,
+   "major": 5.26,
+   "minor": 3.66,
+   "moderate": 4.36
+  },
+  "moderate": 3.1,
+  "name": "Horn Harbor Marina",
+  "units": "ft"
+ },
+ "HMNV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "HMNV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "Hampton River near Hampton (IN MLLW)",
+  "units": "ft"
+ },
+ "HPKV": {
+  "action": 10,
+  "datum": "NAVD88",
+  "lid": "HPKV2",
+  "major": 17,
+  "minor": 11,
+  "mllw": {
+   "action": 11.011,
+   "major": 18.011,
+   "minor": 12.011,
+   "moderate": 15.011
+  },
+  "moderate": 14,
+  "name": "Cameron Run at Huntington - Metro Bridge",
+  "units": "ft"
+ },
+ "HPPV": {
+  "action": 5.75,
+  "datum": "MLLW",
+  "lid": "HPPV2",
+  "major": 9.75,
+  "minor": 7.25,
+  "mllw": {
+   "action": 5.75,
+   "major": 9.75,
+   "minor": 7.25,
+   "moderate": 7.75
+  },
+  "moderate": 7.75,
+  "name": "Elizabeth River at Hunts Pointe Park (IN MLLW)",
+  "units": "ft"
+ },
+ "HRBB": {
+  "action": 2.4,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from MNPT, PCCV, ELGV; first flooded roads and buildings within 3 km (12388 road pieces, 3053 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.7,
+  "minor": 2.8,
+  "mllw": {
+   "action": 4.77,
+   "major": 7.07,
+   "minor": 5.17,
+   "moderate": 6.17
+  },
+  "moderate": 3.8,
+  "name": "Elizabeth River at Bainbridge Boulevard",
+  "units": "ft"
+ },
+ "HRBF": {
+  "action": 2.3,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from MNPT, PCCV, HPPV; first flooded roads and buildings within 3 km (8673 road pieces, 2220 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.9,
+  "minor": 2.9,
+  "mllw": {
+   "action": 4.84,
+   "major": 7.44,
+   "minor": 5.44,
+   "moderate": 6.24
+  },
+  "moderate": 3.7,
+  "name": "Elizabeth River at Battlefield Boulevard",
+  "units": "ft"
+ },
+ "HRBT": {
+  "action": 2.5,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from YRCG, LABV, WRSV; first flooded roads and buildings within 3 km (6864 road pieces, 2173 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.7,
+  "minor": 3.0,
+  "mllw": {
+   "action": 3.87,
+   "major": 6.07,
+   "minor": 4.37,
+   "moderate": 5.17
+  },
+  "moderate": 3.8,
+  "name": "Bay Tree Creek at Bay Tree Road",
+  "units": "ft"
+ },
+ "HRCS": {
+  "action": 3.2,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from YRCG, WRSV, WRDV; first flooded roads and buildings within 3 km (7399 road pieces, 2099 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.1,
+  "minor": 3.5,
+  "mllw": {
+   "action": 4.59,
+   "major": 6.49,
+   "minor": 4.89,
+   "moderate": 5.69
+  },
+  "moderate": 4.3,
+  "name": "Chisman Creek at Seaford Road",
+  "units": "ft"
+ },
+ "HRDP": {
+  "action": 3.8,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from BLYV, ELZV, NRSV; first flooded roads and buildings within 3 km (1443 road pieces, 345 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.5,
+  "minor": 4.3,
+  "mllw": {
+   "action": 5.27,
+   "major": 7.97,
+   "minor": 5.77,
+   "moderate": 7.07
+  },
+  "moderate": 5.6,
+  "name": "Drum Point Creek at Taylor Road",
+  "units": "ft"
+ },
+ "HREC": {
+  "action": 2.3,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LABV, HMNV, FTMV; first flooded roads and buildings within 3 km (9114 road pieces, 2835 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.6,
+  "minor": 2.8,
+  "mllw": {
+   "action": 2.92,
+   "major": 5.22,
+   "minor": 3.42,
+   "moderate": 4.32
+  },
+  "moderate": 3.7,
+  "name": "Easton Cove at Poquoson Avenue",
+  "units": "ft"
+ },
+ "HRLY": {
+  "action": 2.4,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LABV, YRCG, HMNV; first flooded roads and buildings within 3 km (19094 road pieces, 4882 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.6,
+  "minor": 2.9,
+  "mllw": {
+   "action": 3.62,
+   "major": 5.82,
+   "minor": 4.12,
+   "moderate": 4.92
+  },
+  "moderate": 3.7,
+  "name": "Lyons Creek at Hunts Neck Road",
+  "units": "ft"
+ },
+ "HRNW": {
+  "action": 2.3,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LABV, HMNV, YRCG; first flooded roads and buildings within 3 km (20305 road pieces, 5277 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.5,
+  "minor": 2.8,
+  "mllw": {
+   "action": 3.68,
+   "major": 5.88,
+   "minor": 4.18,
+   "moderate": 4.98
+  },
+  "moderate": 3.6,
+  "name": "Northwest Branch Back River at Little Florida Road",
+  "units": "ft"
+ },
+ "HRSP": {
+  "action": 2.6,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from HMNV, FTMV, LABV; first flooded roads and buildings within 3 km (30174 road pieces, 12598 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.9,
+  "minor": 2.9,
+  "mllw": {
+   "action": 3.52,
+   "major": 5.82,
+   "minor": 3.82,
+   "moderate": 4.82
+  },
+  "moderate": 3.9,
+  "name": "Salt Ponds at Old Buckroe Road",
+  "units": "ft"
+ },
+ "HRSW": {
+  "action": 2.7,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from HMNV, LABV, SLRV; first flooded roads and buildings within 3 km (25716 road pieces, 7748 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.1,
+  "minor": 3.2,
+  "mllw": {
+   "action": 3.68,
+   "major": 6.08,
+   "minor": 4.18,
+   "moderate": 4.98
+  },
+  "moderate": 4.0,
+  "name": "Southwest Branch Back River at Charlton Drive",
+  "units": "ft"
+ },
+ "HRWC": {
+  "action": 2.1,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LABV, HMNV, FTMV; first flooded roads and buildings within 3 km (13337 road pieces, 5488 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.5,
+  "minor": 2.7,
+  "mllw": {
+   "action": 3.35,
+   "major": 5.75,
+   "minor": 3.95,
+   "moderate": 4.75
+  },
+  "moderate": 3.5,
+  "name": "Wallace Creek at Beach Road",
+  "units": "ft"
+ },
+ "IHDM": {
+  "action": 3.1,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LSPV, AXTV, WADC; no prepared roads or buildings within 3 km (MHHW transfer only)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.6,
+  "minor": 3.8,
+  "mllw": {
+   "action": 4.054,
+   "major": 6.554,
+   "minor": 4.754,
+   "moderate": 5.054
+  },
+  "moderate": 4.1,
+  "name": "Potomac River at Indian Head",
+  "units": "ft"
+ },
+ "JLMV": {
+  "action": 7,
+  "datum": "NAVD88",
+  "lid": "JLMV2",
+  "major": 11,
+  "minor": 9,
+  "mllw": {
+   "action": 8.69,
+   "major": 12.69,
+   "minor": 10.69,
+   "moderate": 11.69
+  },
+  "moderate": 10,
+  "name": "James River at Leeward Marina",
+  "units": "ft"
+ },
+ "JPHV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "JPHV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "James River near Jordan Point below Hopewell (IN MLLW)",
+  "units": "ft"
+ },
+ "JSFV": {
+  "action": 3.5,
+  "datum": "MLLW",
+  "lid": "JSFV2",
+  "major": 5,
+  "minor": 4,
+  "mllw": {
+   "action": 3.5,
+   "major": 5.0,
+   "minor": 4.0,
+   "moderate": 4.5
+  },
+  "moderate": 4.5,
+  "name": "James River (VA) at Jamestown/Scotland Ferry (IN MLLW)",
+  "units": "ft"
+ },
+ "KIPT": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "KPTV2",
+  "major": 5.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 5.5,
+   "minor": 4.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Chesapeake Bay near Kiptopeke (IN MLLW)",
+  "units": "ft"
+ },
+ "KMNV": {
+  "action": 3.5,
+  "datum": "MLLW",
+  "lid": "KMNV2",
+  "major": 6,
+  "minor": 4,
+  "mllw": {
+   "action": 3.5,
+   "major": 6.0,
+   "minor": 4.0,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Knitting Mill Creek at North Colley (IN MLLW)",
+  "units": "ft"
+ },
+ "LABV": {
+  "action": 4.7,
+  "datum": "MLLW",
+  "lid": "LABV2",
+  "major": 7.2,
+  "minor": 5.2,
+  "mllw": {
+   "action": 4.7,
+   "major": 7.2,
+   "minor": 5.2,
+   "moderate": 6.2
+  },
+  "moderate": 6.2,
+  "name": "SW Branch Back River at Langley Marina (IN MLLW)",
+  "units": "ft"
+ },
+ "LCEV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "LCEV2",
+  "major": 6,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.0,
+   "minor": 4.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Little Creek at East Beach Marina (IN MLLW)",
+  "units": "ft"
+ },
+ "LENM": {
+  "action": 1.9,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from SLIM, SGSM, DAHL; no prepared roads or buildings within 3 km (MHHW transfer only)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.7,
+  "minor": 2.5,
+  "mllw": {
+   "action": 2.897,
+   "major": 5.697,
+   "minor": 3.497,
+   "moderate": 4.497
+  },
+  "moderate": 3.5,
+  "name": "McIntosh Run near Leonardtown",
+  "units": "ft"
+ },
+ "LEWI": {
+  "action": 2.5,
+  "datum": "MLLW",
+  "lid": "LWTV2",
+  "major": 4,
+  "minor": 3,
+  "mllw": {
+   "action": 2.5,
+   "major": 4.0,
+   "minor": 3.0,
+   "moderate": 3.5
+  },
+  "moderate": 3.5,
+  "name": "Potomac River at Lewisetta (IN MLLW)",
+  "units": "ft"
+ },
+ "LHNV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "LHNV2",
+  "major": 5.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 5.5,
+   "minor": 4.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Lynnhaven River near Lynnhaven Inlet (IN MLLW)",
+  "units": "ft"
+ },
+ "LONV": {
+  "action": 4,
+  "datum": "NAVD88",
+  "lid": "LONV2",
+  "major": 7,
+  "minor": 5,
+  "mllw": {
+   "action": 5.654,
+   "major": 8.654,
+   "minor": 6.654,
+   "moderate": 7.654
+  },
+  "moderate": 6,
+  "name": "London Bridge Creek at Route 58 in VA Beach",
+  "units": "ft"
+ },
+ "LRBV": {
+  "action": 5.75,
+  "datum": "MLLW",
+  "lid": "LRBV2",
+  "major": 11.25,
+  "minor": 7.75,
+  "mllw": {
+   "action": 5.75,
+   "major": 11.25,
+   "minor": 7.75,
+   "moderate": 8.75
+  },
+  "moderate": 8.75,
+  "name": "Lake Rudee near Bells Rd in Virginia Beach (MLLW)",
+  "units": "ft"
+ },
+ "LSPV": {
+  "action": 4.3,
+  "datum": "MLLW",
+  "estimate_basis": "NWS sets Action and Minor only; Moderate and Major estimated: MHHW transfer from AXTV, DAHL; first flooded roads and buildings within 3 km",
+  "estimated": [
+   "moderate",
+   "major"
+  ],
+  "lid": "LSPV2",
+  "minor": 5,
+  "mllw": {
+   "action": 4.3,
+   "major": 7.012,
+   "minor": 5.0,
+   "moderate": 5.412
+  },
+  "name": "Potomac River at Leesylvania State Park",
+  "units": "ft"
+ },
+ "LTCV": {
+  "action": 3.25,
+  "datum": "MLLW",
+  "lid": "LTCV2",
+  "major": 6,
+  "minor": 4,
+  "mllw": {
+   "action": 3.25,
+   "major": 6.0,
+   "minor": 4.0,
+   "moderate": 4.5
+  },
+  "moderate": 4.5,
+  "name": "Little Neck Creek at Pinewood Rd in Virginia Beach (MLLW)",
+  "units": "ft"
+ },
+ "MNPT": {
+  "action": 4.5,
+  "datum": "MLLW",
+  "lid": "MNPV2",
+  "major": 7,
+  "minor": 5,
+  "mllw": {
+   "action": 4.5,
+   "major": 7.0,
+   "minor": 5.0,
+   "moderate": 6.0
+  },
+  "moderate": 6,
+  "name": "Elizabeth River near Money Point (IN MLLW)",
+  "units": "ft"
+ },
+ "NCSV": {
+  "action": 2.5,
+  "datum": "MLLW",
+  "lid": "NSWV2",
+  "major": 4.5,
+  "minor": 3,
+  "mllw": {
+   "action": 2.5,
+   "major": 4.5,
+   "minor": 3.0,
+   "moderate": 3.5
+  },
+  "moderate": 3.5,
+  "name": "Nassawadox Creek near Bayford (IN MLLW)",
+  "units": "ft"
+ },
+ "NMCV": {
+  "action": 2.2,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from HMNV, SLRV, FTMV; first flooded roads and buildings within 3 km (27161 road pieces, 8302 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.6,
+  "minor": 2.7,
+  "mllw": {
+   "action": 3.696,
+   "major": 6.096,
+   "minor": 4.196,
+   "moderate": 4.996
+  },
+  "moderate": 3.5,
+  "name": "New Market Creek near Hampton (IN MLLW)",
+  "units": "ft"
+ },
+ "NMDV": {
+  "action": 5,
+  "datum": "MLLW",
+  "lid": "NMDV2",
+  "major": 8,
+  "minor": 5.5,
+  "mllw": {
+   "action": 5.0,
+   "major": 8.0,
+   "minor": 5.5,
+   "moderate": 7.0
+  },
+  "moderate": 7,
+  "name": "Nansemond River at Suffolk (IN MLLW)",
+  "units": "ft"
+ },
+ "NPHP": {
+  "action": 4.2,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from SLRV, RGIV, RESV; first flooded roads and buildings within 3 km (189 road pieces, 26 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point; low confidence: the two halves disagree (MHHW transfer 2.5, roads and buildings 5.8 ft at Action) and Leeward Marina (JLMV2) 2 km away has NWS Action at 7.0 ft",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.0,
+  "minor": 4.4,
+  "mllw": {
+   "action": 5.93,
+   "major": 7.73,
+   "minor": 6.13,
+   "moderate": 7.13
+  },
+  "moderate": 5.4,
+  "name": "James River at Hilton Fishing Pier",
+  "units": "ft"
+ },
+ "NPLC": {
+  "action": 3.6,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WRDV, WRSV, YRCG; first flooded roads and buildings within 3 km (308 road pieces, 177 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.8,
+  "minor": 4.1,
+  "mllw": {
+   "action": 5.26,
+   "major": 7.46,
+   "minor": 5.76,
+   "moderate": 7.06
+  },
+  "moderate": 5.4,
+  "name": "Lucas Creek at Lucas Creek Rd",
+  "units": "ft"
+ },
+ "NPSC": {
+  "action": 3.0,
+  "datum": "NAVD88",
+  "estimate_basis": "NWS categories of Salters Creek at 25th Street (SLRV2), 0.8 km up the same creek; the full method gives 3.0/3.6/4.3/5.3. Caution: this sensor's tide reads 0.7 to 1 ft above SLRV's, so check its datum before trusting a flag",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.0,
+  "minor": 3.5,
+  "mllw": {
+   "action": 4.65,
+   "major": 6.65,
+   "minor": 5.15,
+   "moderate": 5.65
+  },
+  "moderate": 4.0,
+  "name": "Salters Creek at 16th St",
+  "units": "ft"
+ },
+ "NPSK": {
+  "action": 3.9,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WRSV, WRDV, YRCG; no prepared roads or buildings within 3 km (MHHW transfer only); this sensor's MHHW from its record against Sewells Point; low confidence: below Skiffe's Creek dam",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.3,
+  "minor": 4.4,
+  "mllw": {
+   "action": 5.06,
+   "major": 7.46,
+   "minor": 5.56,
+   "moderate": 6.46
+  },
+  "moderate": 5.3,
+  "name": "Skiffe's Creek Dam",
+  "units": "ft"
+ },
+ "NPSR": {
+  "action": 3.6,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WRDV, WRSV, YRCG; first flooded roads and buildings within 3 km (449 road pieces, 222 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.3,
+  "minor": 4.2,
+  "mllw": {
+   "action": 5.16,
+   "major": 7.86,
+   "minor": 5.76,
+   "moderate": 6.96
+  },
+  "moderate": 5.4,
+  "name": "Stoney Run at Beechmont Dr",
+  "units": "ft"
+ },
+ "NRSV": {
+  "action": 5.5,
+  "datum": "MLLW",
+  "lid": "NRSV2",
+  "major": 8,
+  "minor": 6,
+  "mllw": {
+   "action": 5.5,
+   "major": 8.0,
+   "minor": 6.0,
+   "moderate": 7.0
+  },
+  "moderate": 7,
+  "name": "Nansemond River at Sleepy Hole Park (IN MLLW)",
+  "units": "ft"
+ },
+ "ONAV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "ONAV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "South Branch Onancock Creek at Onancock",
+  "units": "ft"
+ },
+ "PCCV": {
+  "action": 4.5,
+  "datum": "MLLW",
+  "lid": "PCCV2",
+  "major": 7,
+  "minor": 5,
+  "mllw": {
+   "action": 4.5,
+   "major": 7.0,
+   "minor": 5.0,
+   "moderate": 6.0
+  },
+  "moderate": 6,
+  "name": "Elizabeth River at Scuffeltown Creek (IN MLLW)",
+  "units": "ft"
+ },
+ "PRLL": {
+  "action": 2.5,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WSPV, JPHV, RAPV; first flooded roads and buildings within 3 km (739 road pieces, 76 buildings at or below 10 ft)",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.8,
+  "minor": 3.0,
+  "mllw": {
+   "action": 4.151,
+   "major": 6.451,
+   "minor": 4.651,
+   "moderate": 5.551
+  },
+  "moderate": 3.9,
+  "name": "Pamunkey River at Lay Landing Rd",
+  "units": "ft"
+ },
+ "PRTV": {
+  "action": 3,
+  "datum": "MLLW",
+  "lid": "PRTV2",
+  "major": 4.25,
+  "minor": 3.25,
+  "mllw": {
+   "action": 3.0,
+   "major": 4.25,
+   "minor": 3.25,
+   "moderate": 3.75
+  },
+  "moderate": 3.75,
+  "name": "Chesapeake Bay at Port Isobel/Tangier Island (IN MLLW)",
+  "units": "ft"
+ },
+ "RAPV": {
+  "action": 2.5,
+  "datum": "MLLW",
+  "lid": "RAPV2",
+  "major": 4,
+  "minor": 3,
+  "mllw": {
+   "action": 2.5,
+   "major": 4.0,
+   "minor": 3.0,
+   "moderate": 3.5
+  },
+  "moderate": 3.5,
+  "name": "Rappahannock River at Tappahannock (IN MLLW)",
+  "units": "ft"
+ },
+ "RDIV": {
+  "action": 5.25,
+  "datum": "MLLW",
+  "lid": "RDIV2",
+  "major": 10.25,
+  "minor": 6.25,
+  "mllw": {
+   "action": 5.25,
+   "major": 10.25,
+   "minor": 6.25,
+   "moderate": 8.25
+  },
+  "moderate": 8.25,
+  "name": "Atlantic Coast near Rudee Inlet (IN MLLW)",
+  "units": "ft"
+ },
+ "RESV": {
+  "action": 2.5,
+  "datum": "NAVD88",
+  "lid": "RESV2",
+  "major": 5,
+  "minor": 3,
+  "mllw": {
+   "action": 4.11,
+   "major": 6.61,
+   "minor": 4.61,
+   "moderate": 5.61
+  },
+  "moderate": 4,
+  "name": "Jones Creek at Rescue Road",
+  "units": "ft"
+ },
+ "RGIV": {
+  "action": 2,
+  "datum": "NAVD88",
+  "lid": "RGIV2",
+  "major": 4.5,
+  "minor": 2.5,
+  "mllw": {
+   "action": 3.09,
+   "major": 5.59,
+   "minor": 3.59,
+   "moderate": 4.59
+  },
+  "moderate": 3.5,
+  "name": "Ragged Island Creek at US 17",
+  "units": "ft"
+ },
+ "RICV": {
+  "action": 6,
+  "datum": "NAVD88",
+  "lid": "RICV2",
+  "major": 28,
+  "minor": 8,
+  "mllw": {
+   "action": 7.675,
+   "major": 29.675,
+   "minor": 9.675,
+   "moderate": 20.675
+  },
+  "moderate": 19,
+  "name": "James River (VA) at Richmond Locks",
+  "units": "ft"
+ },
+ "RPLP": {
+  "action": 1.4,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer only from WCKV, WMPT, WRVV (inverse-distance weights) on this sensor's MHHW from its record against Sewells Point (0.19 ft NAVD88); the impact levels from the inundation tables are not in it yet. WCKV's own NWS categories, 7 km downriver, are 1.4, 1.9, 2.4, 2.9 ft NAVD88",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 3.1,
+  "minor": 1.9,
+  "mllw": {
+   "action": 2.54,
+   "major": 4.24,
+   "minor": 3.04,
+   "moderate": 3.64
+  },
+  "moderate": 2.5,
+  "name": "Piankatank River at Roane Point Landing",
+  "units": "ft"
+ },
+ "SAXV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "SAXV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "Chesapeake Bay near Starling Creek at Saxis (IN MLLW)",
+  "units": "ft"
+ },
+ "SGSM": {
+  "action": 2.5,
+  "datum": "MLLW",
+  "lid": "SGSM2",
+  "major": 5,
+  "minor": 3.5,
+  "mllw": {
+   "action": 2.5,
+   "major": 5.0,
+   "minor": 3.5,
+   "moderate": 4.0
+  },
+  "moderate": 4,
+  "name": "St. George Creek at Straits Point (IN MLLW)",
+  "units": "ft"
+ },
+ "SLIM": {
+  "action": 2.5,
+  "datum": "MLLW",
+  "lid": "SLIM2",
+  "major": 5,
+  "minor": 3,
+  "mllw": {
+   "action": 2.5,
+   "major": 5.0,
+   "minor": 3.0,
+   "moderate": 4.0
+  },
+  "moderate": 4,
+  "name": "Patuxent River at Solomons Island (IN MLLW)",
+  "units": "ft"
+ },
+ "SLRV": {
+  "action": 3,
+  "datum": "NAVD88",
+  "lid": "SLRV2",
+  "major": 5,
+  "minor": 3.5,
+  "mllw": {
+   "action": 4.68,
+   "major": 6.68,
+   "minor": 5.18,
+   "moderate": 5.68
+  },
+  "moderate": 4,
+  "name": "Salters Creek at 25th Street",
+  "units": "ft"
+ },
+ "SMSV": {
+  "action": 3.25,
+  "datum": "gauge",
+  "lid": "SMSV2",
+  "major": 4.5,
+  "minor": 3.5,
+  "mllw": {
+   "action": 4.35,
+   "major": 5.6,
+   "minor": 4.6,
+   "moderate": 5.1
+  },
+  "moderate": 4,
+  "name": "Pagan River at Smithfield Station (IN MLLW)",
+  "units": "ft"
+ },
+ "SWPT": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "SWPV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "James River (VA) at Sewell's Point (IN MLLW)",
+  "units": "ft"
+ },
+ "THAV": {
+  "action": 3.5,
+  "datum": "NAVD88",
+  "lid": "THAV2",
+  "major": 6,
+  "minor": 4,
+  "mllw": {
+   "action": 5.195,
+   "major": 7.695,
+   "minor": 5.695,
+   "moderate": 6.695
+  },
+  "moderate": 5,
+  "name": "Thalia Creek at Route 58 in Thalia",
+  "units": "ft"
+ },
+ "TPLD": {
+  "action": 2.6,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WCKV, WRVV, WMPT; first flooded roads and buildings within 3 km (6499 road pieces, 1086 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.6,
+  "minor": 2.9,
+  "mllw": {
+   "action": 4.3,
+   "major": 6.3,
+   "minor": 4.6,
+   "moderate": 5.5
+  },
+  "moderate": 3.8,
+  "name": "East River at Town Point Landing",
+  "units": "ft"
+ },
+ "USAR": {
+  "action": 1.84,
+  "datum": "NAVD88",
+  "lid": "CRSM2",
+  "major": 3.84,
+  "minor": 2.34,
+  "mllw": {
+   "action": 3.006,
+   "major": 5.006,
+   "minor": 3.506,
+   "moderate": 4.006
+  },
+  "moderate": 2.84,
+  "name": "Chesapeake Bay above Little Annemessex River at Crisfield MD (MLLW)",
+  "same_site_as": "CRSM",
+  "units": "ft"
+ },
+ "USBB": {
+  "action": 1.5,
+  "datum": "NAVD88",
+  "lid": "BGCV2",
+  "major": 2.5,
+  "minor": 1.8,
+  "mllw": {
+   "action": 3.145,
+   "major": 4.145,
+   "minor": 3.445,
+   "moderate": 3.945
+  },
+  "moderate": 2.3,
+  "name": "Beggars Bridge Creek near Dawley Corners",
+  "units": "ft"
+ },
+ "USCB": {
+  "action": 3.5,
+  "datum": "MLLW",
+  "lid": "CHIV2",
+  "major": 6,
+  "minor": 4.5,
+  "mllw": {
+   "action": 3.5,
+   "major": 6.0,
+   "minor": 4.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Chincoteague Channel near Chincoteague Bay Inlet (IN MLLW)",
+  "units": "ft"
+ },
+ "USLN-X": {
+  "action": 1.878,
+  "datum": "NAVD88",
+  "lid": "LTCV2",
+  "major": 4.628,
+  "minor": 2.628,
+  "mllw": {
+   "action": 3.25,
+   "major": 6.0,
+   "minor": 4.0,
+   "moderate": 4.5
+  },
+  "moderate": 3.128,
+  "name": "Little Neck Creek at Pinewood Rd in Virginia Beach (MLLW)",
+  "same_site_as": "LTCV",
+  "units": "ft"
+ },
+ "USNR": {
+  "action": 5,
+  "datum": "MLLW",
+  "lid": "NMDV2",
+  "major": 8,
+  "minor": 5.5,
+  "mllw": {
+   "action": 5.0,
+   "major": 8.0,
+   "minor": 5.5,
+   "moderate": 7.0
+  },
+  "moderate": 7,
+  "name": "Nansemond River at Suffolk (IN MLLW)",
+  "units": "ft"
+ },
+ "USSC": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "SAXV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "Chesapeake Bay near Starling Creek at Saxis (IN MLLW)",
+  "units": "ft"
+ },
+ "VACB": {
+  "action": 4.0,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LONV, WNMV, THAV; first flooded roads and buildings within 3 km (20425 road pieces, 7448 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.7,
+  "minor": 4.5,
+  "mllw": {
+   "action": 5.44,
+   "major": 8.14,
+   "minor": 5.94,
+   "moderate": 6.94
+  },
+  "moderate": 5.5,
+  "name": "London Bridge Creek at Cox's Bridge",
+  "units": "ft"
+ },
+ "VACL": {
+  "action": 2.3,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LTCV, RDIV, LRBV; first flooded roads and buildings within 3 km (10461 road pieces, 2224 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.5,
+  "minor": 3.2,
+  "mllw": {
+   "action": 4.16,
+   "major": 7.36,
+   "minor": 5.06,
+   "moderate": 5.86
+  },
+  "moderate": 4.0,
+  "name": "Crystal Lake",
+  "units": "ft"
+ },
+ "VALI": {
+  "action": 2.9,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from Rudee Inlet (RDIV2), the nearest NWS gauge on the open ocean; the roads within 3 km drain to Back Bay, not the ocean, so their levels (about 1.8 ft) are left out; low confidence",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 7.9,
+  "minor": 3.9,
+  "mllw": {
+   "action": 5.25,
+   "major": 10.25,
+   "minor": 6.25,
+   "moderate": 8.25
+  },
+  "moderate": 5.9,
+  "name": "Atlantic Ocean at Little Island Pier",
+  "units": "ft"
+ },
+ "VALM": {
+  "action": 2.1,
+  "datum": "NAVD88",
+  "estimate_basis": "NWS categories of Long Creek Canal at Canal Road (BBIV2), 0.7 km away on the same creek; the full method gives 2.2/2.8/3.6/4.5",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.6,
+  "minor": 2.6,
+  "mllw": {
+   "action": 3.3,
+   "major": 5.8,
+   "minor": 3.8,
+   "moderate": 4.8
+  },
+  "moderate": 3.6,
+  "name": "Long Creek at Lynnhaven Marine",
+  "units": "ft"
+ },
+ "VALR": {
+  "action": 2.2,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LTCV, LRBV, RDIV; first flooded roads and buildings within 3 km (11775 road pieces, 2128 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 5.5,
+  "minor": 3.1,
+  "mllw": {
+   "action": 3.65,
+   "major": 6.95,
+   "minor": 4.55,
+   "moderate": 5.45
+  },
+  "moderate": 4.0,
+  "name": "Laskin Rd",
+  "units": "ft"
+ },
+ "VAPH": {
+  "action": 2.3,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LHNV, BBIV, LCEV; first flooded roads and buildings within 3 km (7102 road pieces, 1700 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 4.3,
+  "minor": 2.8,
+  "mllw": {
+   "action": 3.8,
+   "major": 5.8,
+   "minor": 4.3,
+   "moderate": 5.0
+  },
+  "moderate": 3.5,
+  "name": "Pleasure House Creek at Shore Drive",
+  "units": "ft"
+ },
+ "VASP": {
+  "action": 4.0,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from THAV, LHNV, EREV; first flooded roads and buildings within 3 km (1140 road pieces, 254 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.4,
+  "minor": 4.5,
+  "mllw": {
+   "action": 5.52,
+   "major": 7.92,
+   "minor": 6.02,
+   "moderate": 7.12
+  },
+  "moderate": 5.6,
+  "name": "Western Branch Lynnhaven River at Saw Pen Point",
+  "units": "ft"
+ },
+ "VAWC": {
+  "action": 4.2,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from LONV, LTCV, BBIV; first flooded roads and buildings within 3 km (2838 road pieces, 745 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 6.7,
+  "minor": 4.8,
+  "mllw": {
+   "action": 5.6,
+   "major": 8.1,
+   "minor": 6.2,
+   "moderate": 7.1
+  },
+  "moderate": 5.7,
+  "name": "Wolfsnare Creek",
+  "units": "ft"
+ },
+ "VIMS": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "YKTV2",
+  "major": 5.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 5.5,
+   "minor": 4.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Chesapeake Bay near Yorktown (IN MLLW)",
+  "units": "ft"
+ },
+ "WACH": {
+  "action": 6,
+  "datum": "MLLW",
+  "lid": "WAHV2",
+  "major": 8,
+  "minor": 6.5,
+  "mllw": {
+   "action": 6.0,
+   "major": 8.0,
+   "minor": 6.5,
+   "moderate": 7.5
+  },
+  "moderate": 7.5,
+  "name": "Atlantic Coast at Wachapreague (IN MLLW)",
+  "units": "ft"
+ },
+ "WADC": {
+  "action": 4.2,
+  "datum": "MLLW",
+  "lid": "WASD2",
+  "major": 7,
+  "minor": 5.3,
+  "mllw": {
+   "action": 4.2,
+   "major": 7.0,
+   "minor": 5.3,
+   "moderate": 6.5
+  },
+  "moderate": 6.5,
+  "name": "Washington Channel at SW Waterfront (IN MLLW)",
+  "units": "ft"
+ },
+ "WCKV": {
+  "action": 2.5,
+  "datum": "MLLW",
+  "lid": "WCKV2",
+  "major": 4,
+  "minor": 3,
+  "mllw": {
+   "action": 2.5,
+   "major": 4.0,
+   "minor": 3.0,
+   "moderate": 3.5
+  },
+  "moderate": 3.5,
+  "name": "Piankatank River above Wharf Creek near Hudgins VA (IN MLLW)",
+  "units": "ft"
+ },
+ "WHLH": {
+  "action": 1.4,
+  "datum": "NAVD88",
+  "estimate_basis": "MHHW transfer from WCKV, WRVV, YRCG; first flooded roads and buildings within 3 km (4768 road pieces, 619 buildings at or below 10 ft); this sensor's MHHW from its record against Sewells Point",
+  "estimated": [
+   "action",
+   "minor",
+   "moderate",
+   "major"
+  ],
+  "lid": null,
+  "major": 3.4,
+  "minor": 1.9,
+  "mllw": {
+   "action": 2.26,
+   "major": 4.26,
+   "minor": 2.76,
+   "moderate": 3.46
+  },
+  "moderate": 2.6,
+  "name": "Winter Harbor Landing at Potato Neck",
+  "units": "ft"
+ },
+ "WMPT": {
+  "action": 2.5,
+  "datum": "MLLW",
+  "lid": "WNDV2",
+  "major": 4,
+  "minor": 3,
+  "mllw": {
+   "action": 2.5,
+   "major": 4.0,
+   "minor": 3.0,
+   "moderate": 3.5
+  },
+  "moderate": 3.5,
+  "name": "Chesapeake Bay at Windmill Point (IN MLLW)",
+  "units": "ft"
+ },
+ "WNMV": {
+  "action": 4.5,
+  "datum": "NAVD88",
+  "lid": "WNCV2",
+  "major": 8,
+  "minor": 5.5,
+  "mllw": {
+   "action": 5.49,
+   "major": 8.99,
+   "minor": 6.49,
+   "moderate": 7.49
+  },
+  "moderate": 6.5,
+  "name": "West Neck Creek near Mapleton",
+  "units": "ft"
+ },
+ "WRDV": {
+  "action": 3,
+  "datum": "NAVD88",
+  "lid": "WRDV2",
+  "major": 5,
+  "minor": 3.5,
+  "mllw": {
+   "action": 4.66,
+   "major": 6.66,
+   "minor": 5.16,
+   "moderate": 5.66
+  },
+  "moderate": 4,
+  "name": "Warwick River at Denbigh Blvd",
+  "units": "ft"
+ },
+ "WRSV": {
+  "action": 4.5,
+  "datum": "NAVD88",
+  "lid": "WRSV2",
+  "major": 7.5,
+  "minor": 5,
+  "mllw": {
+   "action": 6.2,
+   "major": 9.2,
+   "minor": 6.7,
+   "moderate": 7.95
+  },
+  "moderate": 6.25,
+  "name": "Warwick River at Shellabarger Dr",
+  "units": "ft"
+ },
+ "WRVV": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "WRVV2",
+  "major": 6.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 6.5,
+   "minor": 4.5,
+   "moderate": 5.5
+  },
+  "moderate": 5.5,
+  "name": "Ware River near Schley (IN MLLW)",
+  "units": "ft"
+ },
+ "WSPV": {
+  "action": 4.5,
+  "datum": "MLLW",
+  "lid": "WSPV2",
+  "major": 7,
+  "minor": 5,
+  "mllw": {
+   "action": 4.5,
+   "major": 7.0,
+   "minor": 5.0,
+   "moderate": 6.0
+  },
+  "moderate": 6,
+  "name": "York River near West Point (IN MLLW)",
+  "units": "ft"
+ },
+ "YRCG": {
+  "action": 4,
+  "datum": "MLLW",
+  "lid": "YKTV2",
+  "major": 5.5,
+  "minor": 4.5,
+  "mllw": {
+   "action": 4.0,
+   "major": 5.5,
+   "minor": 4.5,
+   "moderate": 5.0
+  },
+  "moderate": 5,
+  "name": "Chesapeake Bay near Yorktown (IN MLLW)",
+  "units": "ft"
+ }
+}
