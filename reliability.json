@@ -1,0 +1,4978 @@
+{
+ "updated": "2026-12-12T12:21Z",
+ "check_h": 72,
+ "flag_below_S": 0.45,
+ "clear_at_S": 0.6,
+ "stations": [
+  {
+   "station": "ALEV",
+   "coverage": 1.0,
+   "N": 0.982,
+   "neighbor": "AXTV",
+   "neighbor_km": 4.89,
+   "neighbors": [
+    {
+     "station": "AXTV",
+     "km": 4.89,
+     "S": 0.982,
+     "r_ref": 0.999,
+     "gain": 1.02,
+     "lag_min": 6
+    },
+    {
+     "station": "BPAD",
+     "km": 5.39,
+     "S": 0.977,
+     "r_ref": 1.0,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "WADC",
+     "km": 5.97,
+     "S": 0.981,
+     "r_ref": 1.0,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "HPKV",
+     "km": 9.78,
+     "S": 0.665,
+     "r_ref": 0.833,
+     "gain": 1.53,
+     "lag_min": -18
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "ARPV",
+   "coverage": 0.99,
+   "N": 0.167,
+   "neighbor": "RICV",
+   "neighbor_km": 52.12,
+   "neighbors": [
+    {
+     "station": "JPHV",
+     "km": 23.45,
+     "S": 0.164,
+     "r_ref": 0.48,
+     "gain": 0.66,
+     "lag_min": 90
+    },
+    {
+     "station": "RICV",
+     "km": 52.12,
+     "S": 0.167,
+     "r_ref": 0.654,
+     "gain": 0.8,
+     "lag_min": 0
+    },
+    {
+     "station": "JSFV",
+     "km": 68.92,
+     "S": 0.165,
+     "r_ref": 0.393,
+     "gain": 0.62,
+     "lag_min": 180
+    },
+    {
+     "station": "CRAM",
+     "km": 84.69,
+     "S": 0.157,
+     "r_ref": 0.477,
+     "gain": 0.65,
+     "lag_min": 156
+    }
+   ],
+   "verdict": "departs",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 1.21,
+   "faults": []
+  },
+  {
+   "station": "AXTV",
+   "coverage": 1.0,
+   "N": 0.982,
+   "neighbor": "ALEV",
+   "neighbor_km": 4.89,
+   "neighbors": [
+    {
+     "station": "ALEV",
+     "km": 4.89,
+     "S": 0.982,
+     "r_ref": 0.999,
+     "gain": 0.98,
+     "lag_min": -6
+    },
+    {
+     "station": "HPKV",
+     "km": 4.89,
+     "S": 0.667,
+     "r_ref": 0.839,
+     "gain": 1.51,
+     "lag_min": -24
+    },
+    {
+     "station": "BPAD",
+     "km": 7.65,
+     "S": 0.976,
+     "r_ref": 0.999,
+     "gain": 0.96,
+     "lag_min": -6
+    },
+    {
+     "station": "WADC",
+     "km": 8.24,
+     "S": 0.978,
+     "r_ref": 0.999,
+     "gain": 0.97,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "BBIV",
+   "coverage": 1.0,
+   "N": 0.959,
+   "neighbor": "VALM",
+   "neighbor_km": 0.98,
+   "neighbors": [
+    {
+     "station": "VALM",
+     "km": 0.98,
+     "S": 0.959,
+     "r_ref": 0.998,
+     "gain": 0.96,
+     "lag_min": 30
+    },
+    {
+     "station": "LHNV",
+     "km": 3.4,
+     "S": 0.923,
+     "r_ref": 0.988,
+     "gain": 0.84,
+     "lag_min": 78
+    },
+    {
+     "station": "VAPH",
+     "km": 4.81,
+     "S": 0.946,
+     "r_ref": 0.985,
+     "gain": 0.88,
+     "lag_min": 48
+    },
+    {
+     "station": "VACL",
+     "km": 7.71,
+     "S": 0.957,
+     "r_ref": 0.997,
+     "gain": 0.96,
+     "lag_min": -30
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "BCMV",
+   "coverage": 1.0,
+   "N": 0.969,
+   "neighbor": "LONV",
+   "neighbor_km": 3.21,
+   "neighbors": [
+    {
+     "station": "LONV",
+     "km": 3.21,
+     "S": 0.969,
+     "r_ref": 0.998,
+     "gain": 1.0,
+     "lag_min": 18
+    },
+    {
+     "station": "VACB",
+     "km": 3.58,
+     "S": 0.926,
+     "r_ref": 0.994,
+     "gain": 0.98,
+     "lag_min": -18
+    },
+    {
+     "station": "WNMV",
+     "km": 3.81,
+     "S": 0.836,
+     "r_ref": 0.938,
+     "gain": 1.13,
+     "lag_min": -42
+    },
+    {
+     "station": "VAWC",
+     "km": 6.48,
+     "S": 0.954,
+     "r_ref": 0.997,
+     "gain": 0.98,
+     "lag_min": 18
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.03,
+   "faults": []
+  },
+  {
+   "station": "BISH",
+   "coverage": 1.0,
+   "N": 0.888,
+   "neighbor": "PRTV",
+   "neighbor_km": 44.78,
+   "neighbors": [
+    {
+     "station": "CRSM",
+     "km": 33.21,
+     "S": 0.881,
+     "r_ref": 0.989,
+     "gain": 0.97,
+     "lag_min": 66
+    },
+    {
+     "station": "USAR",
+     "km": 33.21,
+     "S": 0.881,
+     "r_ref": 0.989,
+     "gain": 0.97,
+     "lag_min": 66
+    },
+    {
+     "station": "SLIM",
+     "km": 40.64,
+     "S": 0.85,
+     "r_ref": 0.96,
+     "gain": 1.09,
+     "lag_min": -30
+    },
+    {
+     "station": "PRTV",
+     "km": 44.78,
+     "S": 0.888,
+     "r_ref": 0.981,
+     "gain": 1.06,
+     "lag_min": 102
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "BKNV",
+   "coverage": 1.0,
+   "N": 0.951,
+   "neighbor": "LABV",
+   "neighbor_km": 7.98,
+   "neighbors": [
+    {
+     "station": "HRNW",
+     "km": 3.86,
+     "S": 0.95,
+     "r_ref": 0.989,
+     "gain": 1.03,
+     "lag_min": 12
+    },
+    {
+     "station": "LABV",
+     "km": 7.98,
+     "S": 0.951,
+     "r_ref": 0.995,
+     "gain": 1.0,
+     "lag_min": 18
+    },
+    {
+     "station": "BRDH",
+     "km": 9.65,
+     "S": 0.924,
+     "r_ref": 0.992,
+     "gain": 1.03,
+     "lag_min": 24
+    },
+    {
+     "station": "HRSW",
+     "km": 12.36,
+     "S": 0.878,
+     "r_ref": 0.96,
+     "gain": 1.05,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.04,
+   "faults": []
+  },
+  {
+   "station": "BLDM",
+   "coverage": 0.99,
+   "N": 0.977,
+   "neighbor": "ALEV",
+   "neighbor_km": 17.23,
+   "neighbors": [
+    {
+     "station": "CHVM",
+     "km": 2.78,
+     "S": 0.735,
+     "r_ref": 0.922,
+     "gain": 1.1,
+     "lag_min": 12
+    },
+    {
+     "station": "BPAD",
+     "km": 11.95,
+     "S": 0.97,
+     "r_ref": 0.996,
+     "gain": 1.02,
+     "lag_min": 18
+    },
+    {
+     "station": "WADC",
+     "km": 14.29,
+     "S": 0.969,
+     "r_ref": 0.996,
+     "gain": 1.03,
+     "lag_min": 24
+    },
+    {
+     "station": "ALEV",
+     "km": 17.23,
+     "S": 0.977,
+     "r_ref": 0.996,
+     "gain": 1.03,
+     "lag_min": 24
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "BLYV",
+   "coverage": 1.0,
+   "N": 0.976,
+   "neighbor": "HRDP",
+   "neighbor_km": 6.24,
+   "neighbors": [
+    {
+     "station": "HRDP",
+     "km": 6.24,
+     "S": 0.976,
+     "r_ref": 0.998,
+     "gain": 1.0,
+     "lag_min": -6
+    },
+    {
+     "station": "ELZV",
+     "km": 6.67,
+     "S": 0.962,
+     "r_ref": 0.999,
+     "gain": 1.03,
+     "lag_min": 12
+    },
+    {
+     "station": "EZMV",
+     "km": 12.42,
+     "S": 0.962,
+     "r_ref": 0.998,
+     "gain": 1.05,
+     "lag_min": 18
+    },
+    {
+     "station": "PCCV",
+     "km": 18.28,
+     "S": 0.962,
+     "r_ref": 0.998,
+     "gain": 1.02,
+     "lag_min": 12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "BMCV",
+   "coverage": 1.0,
+   "N": 0.983,
+   "neighbor": "DPCV",
+   "neighbor_km": 12.21,
+   "neighbors": [
+    {
+     "station": "HRBF",
+     "km": 3.71,
+     "S": 0.977,
+     "r_ref": 0.999,
+     "gain": 1.0,
+     "lag_min": 6
+    },
+    {
+     "station": "MNPT",
+     "km": 10.57,
+     "S": 0.962,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": 18
+    },
+    {
+     "station": "HRBB",
+     "km": 11.76,
+     "S": 0.961,
+     "r_ref": 0.997,
+     "gain": 1.03,
+     "lag_min": 12
+    },
+    {
+     "station": "DPCV",
+     "km": 12.21,
+     "S": 0.983,
+     "r_ref": 0.999,
+     "gain": 0.99,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "BPAD",
+   "coverage": 0.97,
+   "N": 0.991,
+   "neighbor": "WADC",
+   "neighbor_km": 2.34,
+   "neighbors": [
+    {
+     "station": "WADC",
+     "km": 2.34,
+     "S": 0.991,
+     "r_ref": 1.0,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "ALEV",
+     "km": 5.39,
+     "S": 0.977,
+     "r_ref": 1.0,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "AXTV",
+     "km": 7.65,
+     "S": 0.976,
+     "r_ref": 0.999,
+     "gain": 1.04,
+     "lag_min": 6
+    },
+    {
+     "station": "GTND",
+     "km": 8.31,
+     "S": 0.983,
+     "r_ref": 0.999,
+     "gain": 0.99,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "BRDH",
+   "coverage": 0.99,
+   "N": 0.967,
+   "neighbor": "LABV",
+   "neighbor_km": 4.97,
+   "neighbors": [
+    {
+     "station": "HRWC",
+     "km": 3.38,
+     "S": 0.865,
+     "r_ref": 0.933,
+     "gain": 0.99,
+     "lag_min": -36
+    },
+    {
+     "station": "LABV",
+     "km": 4.97,
+     "S": 0.967,
+     "r_ref": 0.998,
+     "gain": 0.97,
+     "lag_min": -6
+    },
+    {
+     "station": "HRSP",
+     "km": 8.05,
+     "S": 0.82,
+     "r_ref": 0.95,
+     "gain": 1.14,
+     "lag_min": -6
+    },
+    {
+     "station": "HRNW",
+     "km": 8.7,
+     "S": 0.901,
+     "r_ref": 0.986,
+     "gain": 1.01,
+     "lag_min": -12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "CBBT",
+   "coverage": 1.0,
+   "N": 0.929,
+   "neighbor": "LCEV",
+   "neighbor_km": 15.97,
+   "neighbors": [
+    {
+     "station": "LHNV",
+     "km": 14.99,
+     "S": 0.914,
+     "r_ref": 0.984,
+     "gain": 1.08,
+     "lag_min": -30
+    },
+    {
+     "station": "LCEV",
+     "km": 15.97,
+     "S": 0.929,
+     "r_ref": 0.992,
+     "gain": 1.01,
+     "lag_min": -6
+    },
+    {
+     "station": "VALM",
+     "km": 16.38,
+     "S": 0.87,
+     "r_ref": 0.962,
+     "gain": 1.18,
+     "lag_min": -78
+    },
+    {
+     "station": "VAPH",
+     "km": 16.5,
+     "S": 0.861,
+     "r_ref": 0.973,
+     "gain": 1.11,
+     "lag_min": -54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.06,
+   "faults": []
+  },
+  {
+   "station": "CCHV",
+   "coverage": 0.36,
+   "N": 0.969,
+   "neighbor": "WACH",
+   "neighbor_km": 44.35,
+   "neighbors": [
+    {
+     "station": "KIPT",
+     "km": 27.93,
+     "S": 0.932,
+     "r_ref": 0.985,
+     "gain": 1.57,
+     "lag_min": -6
+    },
+    {
+     "station": "CBBT",
+     "km": 35.92,
+     "S": 0.931,
+     "r_ref": 0.988,
+     "gain": 1.5,
+     "lag_min": 12
+    },
+    {
+     "station": "WACH",
+     "km": 44.35,
+     "S": 0.969,
+     "r_ref": 0.995,
+     "gain": 1.11,
+     "lag_min": 12
+    },
+    {
+     "station": "LHNV",
+     "km": 49.98,
+     "S": 0.843,
+     "r_ref": 0.959,
+     "gain": 1.62,
+     "lag_min": -12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "CHIV",
+   "coverage": 0.98,
+   "N": 0.955,
+   "neighbor": "CCHV",
+   "neighbor_km": 86.98,
+   "neighbors": [
+    {
+     "station": "WACH",
+     "km": 42.7,
+     "S": 0.926,
+     "r_ref": 0.987,
+     "gain": 0.72,
+     "lag_min": -36
+    },
+    {
+     "station": "CCHV",
+     "km": 86.98,
+     "S": 0.955,
+     "r_ref": 0.981,
+     "gain": 0.65,
+     "lag_min": -48
+    },
+    {
+     "station": "KIPT",
+     "km": 114.0,
+     "S": 0.914,
+     "r_ref": 0.981,
+     "gain": 1.04,
+     "lag_min": -54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "CHVM",
+   "coverage": 0.67,
+   "N": 0.733,
+   "neighbor": "BLDM",
+   "neighbor_km": 2.78,
+   "neighbors": [
+    {
+     "station": "BLDM",
+     "km": 2.78,
+     "S": 0.733,
+     "r_ref": 0.922,
+     "gain": 0.77,
+     "lag_min": -12
+    },
+    {
+     "station": "BPAD",
+     "km": 10.41,
+     "S": 0.701,
+     "r_ref": 0.89,
+     "gain": 0.8,
+     "lag_min": 12
+    },
+    {
+     "station": "WADC",
+     "km": 12.75,
+     "S": 0.71,
+     "r_ref": 0.89,
+     "gain": 0.8,
+     "lag_min": 12
+    },
+    {
+     "station": "ALEV",
+     "km": 15.69,
+     "S": 0.724,
+     "r_ref": 0.896,
+     "gain": 0.81,
+     "lag_min": 12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.21,
+   "faults": []
+  },
+  {
+   "station": "CNRC",
+   "coverage": 0.99,
+   "N": 0.801,
+   "neighbor": "LSPV",
+   "neighbor_km": 30.8,
+   "neighbors": [
+    {
+     "station": "LSPV",
+     "km": 30.8,
+     "S": 0.801,
+     "r_ref": 0.977,
+     "gain": 0.9,
+     "lag_min": -84
+    },
+    {
+     "station": "IHDM",
+     "km": 34.13,
+     "S": 0.799,
+     "r_ref": 0.969,
+     "gain": 0.85,
+     "lag_min": -90
+    },
+    {
+     "station": "DAHL",
+     "km": 37.71,
+     "S": 0.764,
+     "r_ref": 0.969,
+     "gain": 0.92,
+     "lag_min": 156
+    },
+    {
+     "station": "AXTV",
+     "km": 63.44,
+     "S": 0.691,
+     "r_ref": 0.888,
+     "gain": 0.63,
+     "lag_min": -156
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "CRAM",
+   "coverage": 1.0,
+   "N": 0.91,
+   "neighbor": "JPHV",
+   "neighbor_km": 61.24,
+   "neighbors": [
+    {
+     "station": "JSFV",
+     "km": 33.26,
+     "S": 0.878,
+     "r_ref": 0.975,
+     "gain": 1.14,
+     "lag_min": 120
+    },
+    {
+     "station": "NPSK",
+     "km": 56.62,
+     "S": 0.9,
+     "r_ref": 0.98,
+     "gain": 1.1,
+     "lag_min": 180
+    },
+    {
+     "station": "JPHV",
+     "km": 61.24,
+     "S": 0.91,
+     "r_ref": 0.976,
+     "gain": 0.99,
+     "lag_min": -66
+    },
+    {
+     "station": "WRDV",
+     "km": 66.76,
+     "S": 0.794,
+     "r_ref": 0.943,
+     "gain": 0.96,
+     "lag_min": 180
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.04,
+   "faults": []
+  },
+  {
+   "station": "CRSM",
+   "coverage": 1.0,
+   "N": 1.0,
+   "neighbor": "USAR",
+   "neighbor_km": 0.13,
+   "neighbors": [
+    {
+     "station": "USAR",
+     "km": 0.13,
+     "S": 1.0,
+     "r_ref": 1.0,
+     "gain": 1.0,
+     "lag_min": 0
+    },
+    {
+     "station": "SAXV",
+     "km": 16.63,
+     "S": 0.916,
+     "r_ref": 0.98,
+     "gain": 0.88,
+     "lag_min": 12
+    },
+    {
+     "station": "PRTV",
+     "km": 20.18,
+     "S": 0.935,
+     "r_ref": 0.974,
+     "gain": 1.07,
+     "lag_min": 36
+    },
+    {
+     "station": "BISH",
+     "km": 33.21,
+     "S": 0.884,
+     "r_ref": 0.989,
+     "gain": 1.01,
+     "lag_min": -66
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.0,
+   "faults": []
+  },
+  {
+   "station": "DAHL",
+   "coverage": 1.0,
+   "N": 0.829,
+   "neighbor": "SGSM",
+   "neighbor_km": 55.64,
+   "neighbors": [
+    {
+     "station": "CNRC",
+     "km": 37.71,
+     "S": 0.801,
+     "r_ref": 0.969,
+     "gain": 1.03,
+     "lag_min": -156
+    },
+    {
+     "station": "LENM",
+     "km": 46.45,
+     "S": 0.586,
+     "r_ref": 0.689,
+     "gain": 0.41,
+     "lag_min": -48
+    },
+    {
+     "station": "SGSM",
+     "km": 55.64,
+     "S": 0.829,
+     "r_ref": 0.983,
+     "gain": 1.07,
+     "lag_min": 84
+    },
+    {
+     "station": "LSPV",
+     "km": 57.37,
+     "S": 0.636,
+     "r_ref": 0.92,
+     "gain": 0.9,
+     "lag_min": -180
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "DPCV",
+   "coverage": 0.99,
+   "N": 0.984,
+   "neighbor": "MNPT",
+   "neighbor_km": 6.61,
+   "neighbors": [
+    {
+     "station": "MNPT",
+     "km": 6.61,
+     "S": 0.984,
+     "r_ref": 0.999,
+     "gain": 1.05,
+     "lag_min": 6
+    },
+    {
+     "station": "HRBB",
+     "km": 7.8,
+     "S": 0.971,
+     "r_ref": 0.999,
+     "gain": 1.04,
+     "lag_min": 0
+    },
+    {
+     "station": "PCCV",
+     "km": 11.06,
+     "S": 0.971,
+     "r_ref": 0.999,
+     "gain": 1.06,
+     "lag_min": 12
+    },
+    {
+     "station": "HRBF",
+     "km": 12.15,
+     "S": 0.97,
+     "r_ref": 0.998,
+     "gain": 1.01,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.0,
+   "faults": []
+  },
+  {
+   "station": "ELGV",
+   "coverage": 1.0,
+   "N": 0.984,
+   "neighbor": "PCCV",
+   "neighbor_km": 7.22,
+   "neighbors": [
+    {
+     "station": "HPPV",
+     "km": 4.64,
+     "S": 0.977,
+     "r_ref": 0.998,
+     "gain": 1.0,
+     "lag_min": -6
+    },
+    {
+     "station": "EZMV",
+     "km": 6.61,
+     "S": 0.983,
+     "r_ref": 0.999,
+     "gain": 1.02,
+     "lag_min": 6
+    },
+    {
+     "station": "PCCV",
+     "km": 7.22,
+     "S": 0.984,
+     "r_ref": 1.0,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "EREV",
+     "km": 9.03,
+     "S": 0.946,
+     "r_ref": 0.987,
+     "gain": 0.98,
+     "lag_min": -36
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "ELZV",
+   "coverage": 1.0,
+   "N": 0.983,
+   "neighbor": "PCCV",
+   "neighbor_km": 11.62,
+   "neighbors": [
+    {
+     "station": "EZMV",
+     "km": 5.75,
+     "S": 0.977,
+     "r_ref": 1.0,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "HRDP",
+     "km": 6.5,
+     "S": 0.952,
+     "r_ref": 0.997,
+     "gain": 0.96,
+     "lag_min": -18
+    },
+    {
+     "station": "BLYV",
+     "km": 6.67,
+     "S": 0.962,
+     "r_ref": 0.999,
+     "gain": 0.96,
+     "lag_min": -12
+    },
+    {
+     "station": "PCCV",
+     "km": 11.62,
+     "S": 0.983,
+     "r_ref": 0.999,
+     "gain": 0.98,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "EREV",
+   "coverage": 1.0,
+   "N": 0.943,
+   "neighbor": "ELGV",
+   "neighbor_km": 9.03,
+   "neighbors": [
+    {
+     "station": "HPPV",
+     "km": 4.4,
+     "S": 0.943,
+     "r_ref": 0.989,
+     "gain": 1.0,
+     "lag_min": 36
+    },
+    {
+     "station": "ELGV",
+     "km": 9.03,
+     "S": 0.943,
+     "r_ref": 0.987,
+     "gain": 0.99,
+     "lag_min": 36
+    },
+    {
+     "station": "EZMV",
+     "km": 15.64,
+     "S": 0.92,
+     "r_ref": 0.985,
+     "gain": 1.01,
+     "lag_min": 48
+    },
+    {
+     "station": "PCCV",
+     "km": 16.25,
+     "S": 0.922,
+     "r_ref": 0.987,
+     "gain": 0.99,
+     "lag_min": 42
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.05,
+   "faults": []
+  },
+  {
+   "station": "EZMV",
+   "coverage": 1.0,
+   "N": 0.983,
+   "neighbor": "ELGV",
+   "neighbor_km": 6.61,
+   "neighbors": [
+    {
+     "station": "ELZV",
+     "km": 5.75,
+     "S": 0.977,
+     "r_ref": 1.0,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "ELGV",
+     "km": 6.61,
+     "S": 0.983,
+     "r_ref": 0.999,
+     "gain": 0.98,
+     "lag_min": -6
+    },
+    {
+     "station": "PCCV",
+     "km": 6.75,
+     "S": 0.978,
+     "r_ref": 0.999,
+     "gain": 0.97,
+     "lag_min": -6
+    },
+    {
+     "station": "KMNV",
+     "km": 9.61,
+     "S": 0.971,
+     "r_ref": 0.999,
+     "gain": 1.0,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "FEDV",
+   "coverage": 0.99,
+   "N": 0.352,
+   "neighbor": "RAPV",
+   "neighbor_km": 90.7,
+   "neighbors": [
+    {
+     "station": "RAPV",
+     "km": 90.7,
+     "S": 0.352,
+     "r_ref": 0.561,
+     "gain": 1.05,
+     "lag_min": 180
+    }
+   ],
+   "verdict": "departs",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.245,
+   "above_ft": -0.16,
+   "faults": []
+  },
+  {
+   "station": "FTMV",
+   "coverage": 1.0,
+   "N": 0.981,
+   "neighbor": "SWPT",
+   "neighbor_km": 6.73,
+   "neighbors": [
+    {
+     "station": "HMNV",
+     "km": 4.96,
+     "S": 0.977,
+     "r_ref": 0.999,
+     "gain": 0.98,
+     "lag_min": -6
+    },
+    {
+     "station": "SWPT",
+     "km": 6.73,
+     "S": 0.981,
+     "r_ref": 0.999,
+     "gain": 0.99,
+     "lag_min": -18
+    },
+    {
+     "station": "NPSC",
+     "km": 8.3,
+     "S": 0.876,
+     "r_ref": 0.988,
+     "gain": 0.94,
+     "lag_min": -12
+    },
+    {
+     "station": "SLRV",
+     "km": 9.23,
+     "S": 0.933,
+     "r_ref": 0.991,
+     "gain": 0.98,
+     "lag_min": -24
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.0,
+   "faults": []
+  },
+  {
+   "station": "GTND",
+   "coverage": 0.99,
+   "N": 0.983,
+   "neighbor": "BPAD",
+   "neighbor_km": 8.31,
+   "neighbors": [
+    {
+     "station": "BPAD",
+     "km": 8.31,
+     "S": 0.983,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "WADC",
+     "km": 8.79,
+     "S": 0.981,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "ALEV",
+     "km": 10.2,
+     "S": 0.967,
+     "r_ref": 0.998,
+     "gain": 1.02,
+     "lag_min": 0
+    },
+    {
+     "station": "AXTV",
+     "km": 12.47,
+     "S": 0.966,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "HHMH",
+   "coverage": 1.0,
+   "N": 0.895,
+   "neighbor": "TPLD",
+   "neighbor_km": 22.93,
+   "neighbors": [
+    {
+     "station": "WHLH",
+     "km": 6.89,
+     "S": 0.844,
+     "r_ref": 0.958,
+     "gain": 1.11,
+     "lag_min": -102
+    },
+    {
+     "station": "WCKV",
+     "km": 21.83,
+     "S": 0.876,
+     "r_ref": 0.978,
+     "gain": 1.14,
+     "lag_min": -72
+    },
+    {
+     "station": "TPLD",
+     "km": 22.93,
+     "S": 0.895,
+     "r_ref": 0.979,
+     "gain": 0.83,
+     "lag_min": 6
+    },
+    {
+     "station": "WRVV",
+     "km": 24.6,
+     "S": 0.894,
+     "r_ref": 0.984,
+     "gain": 0.83,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "HMNV",
+   "coverage": 1.0,
+   "N": 0.977,
+   "neighbor": "FTMV",
+   "neighbor_km": 4.96,
+   "neighbors": [
+    {
+     "station": "FTMV",
+     "km": 4.96,
+     "S": 0.977,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 6
+    },
+    {
+     "station": "NPSC",
+     "km": 8.84,
+     "S": 0.88,
+     "r_ref": 0.988,
+     "gain": 0.95,
+     "lag_min": -6
+    },
+    {
+     "station": "SLRV",
+     "km": 9.77,
+     "S": 0.942,
+     "r_ref": 0.991,
+     "gain": 1.0,
+     "lag_min": -12
+    },
+    {
+     "station": "SWPT",
+     "km": 10.15,
+     "S": 0.971,
+     "r_ref": 0.998,
+     "gain": 1.01,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "HPKV",
+   "coverage": 1.0,
+   "N": 0.545,
+   "neighbor": "AXTV",
+   "neighbor_km": 4.89,
+   "neighbors": [
+    {
+     "station": "AXTV",
+     "km": 4.89,
+     "S": 0.545,
+     "r_ref": 0.839,
+     "gain": 0.47,
+     "lag_min": 24
+    },
+    {
+     "station": "ALEV",
+     "km": 9.78,
+     "S": 0.542,
+     "r_ref": 0.833,
+     "gain": 0.45,
+     "lag_min": 18
+    },
+    {
+     "station": "BPAD",
+     "km": 12.54,
+     "S": 0.526,
+     "r_ref": 0.828,
+     "gain": 0.45,
+     "lag_min": 18
+    },
+    {
+     "station": "WADC",
+     "km": 13.13,
+     "S": 0.533,
+     "r_ref": 0.827,
+     "gain": 0.45,
+     "lag_min": 18
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.029,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.1,
+   "faults": []
+  },
+  {
+   "station": "HPPV",
+   "coverage": 1.0,
+   "N": 0.976,
+   "neighbor": "ELGV",
+   "neighbor_km": 4.64,
+   "neighbors": [
+    {
+     "station": "EREV",
+     "km": 4.4,
+     "S": 0.944,
+     "r_ref": 0.989,
+     "gain": 0.98,
+     "lag_min": -36
+    },
+    {
+     "station": "ELGV",
+     "km": 4.64,
+     "S": 0.976,
+     "r_ref": 0.998,
+     "gain": 0.99,
+     "lag_min": 6
+    },
+    {
+     "station": "EZMV",
+     "km": 11.25,
+     "S": 0.962,
+     "r_ref": 0.996,
+     "gain": 1.01,
+     "lag_min": 12
+    },
+    {
+     "station": "PCCV",
+     "km": 11.86,
+     "S": 0.967,
+     "r_ref": 0.997,
+     "gain": 0.99,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "HRBB",
+   "coverage": 1.0,
+   "N": 0.978,
+   "neighbor": "MNPT",
+   "neighbor_km": 2.02,
+   "neighbors": [
+    {
+     "station": "MNPT",
+     "km": 2.02,
+     "S": 0.978,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 6
+    },
+    {
+     "station": "PCCV",
+     "km": 6.46,
+     "S": 0.968,
+     "r_ref": 0.999,
+     "gain": 1.02,
+     "lag_min": 12
+    },
+    {
+     "station": "DPCV",
+     "km": 7.8,
+     "S": 0.971,
+     "r_ref": 0.999,
+     "gain": 0.96,
+     "lag_min": 0
+    },
+    {
+     "station": "HRBF",
+     "km": 11.69,
+     "S": 0.974,
+     "r_ref": 0.998,
+     "gain": 0.97,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "HRBF",
+   "coverage": 1.0,
+   "N": 0.977,
+   "neighbor": "BMCV",
+   "neighbor_km": 3.71,
+   "neighbors": [
+    {
+     "station": "BMCV",
+     "km": 3.71,
+     "S": 0.977,
+     "r_ref": 0.999,
+     "gain": 1.0,
+     "lag_min": -6
+    },
+    {
+     "station": "MNPT",
+     "km": 10.51,
+     "S": 0.965,
+     "r_ref": 0.997,
+     "gain": 1.03,
+     "lag_min": 12
+    },
+    {
+     "station": "HRBB",
+     "km": 11.69,
+     "S": 0.974,
+     "r_ref": 0.998,
+     "gain": 1.03,
+     "lag_min": 6
+    },
+    {
+     "station": "DPCV",
+     "km": 12.15,
+     "S": 0.97,
+     "r_ref": 0.998,
+     "gain": 0.99,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "HRBT",
+   "coverage": 1.0,
+   "N": 0.95,
+   "neighbor": "HRCS",
+   "neighbor_km": 9.1,
+   "neighbors": [
+    {
+     "station": "HRLY",
+     "km": 7.11,
+     "S": 0.888,
+     "r_ref": 0.981,
+     "gain": 1.06,
+     "lag_min": 6
+    },
+    {
+     "station": "HRCS",
+     "km": 9.1,
+     "S": 0.95,
+     "r_ref": 0.997,
+     "gain": 0.96,
+     "lag_min": 12
+    },
+    {
+     "station": "HREC",
+     "km": 9.69,
+     "S": 0.803,
+     "r_ref": 0.949,
+     "gain": 1.11,
+     "lag_min": -18
+    },
+    {
+     "station": "YRCG",
+     "km": 11.22,
+     "S": 0.949,
+     "r_ref": 0.992,
+     "gain": 0.97,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "HRCS",
+   "coverage": 1.0,
+   "N": 0.951,
+   "neighbor": "HRBT",
+   "neighbor_km": 9.1,
+   "neighbors": [
+    {
+     "station": "HRBT",
+     "km": 9.1,
+     "S": 0.951,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": -12
+    },
+    {
+     "station": "HRLY",
+     "km": 10.29,
+     "S": 0.879,
+     "r_ref": 0.978,
+     "gain": 1.09,
+     "lag_min": 0
+    },
+    {
+     "station": "HREC",
+     "km": 12.9,
+     "S": 0.793,
+     "r_ref": 0.94,
+     "gain": 1.14,
+     "lag_min": -24
+    },
+    {
+     "station": "YRCG",
+     "km": 18.02,
+     "S": 0.936,
+     "r_ref": 0.994,
+     "gain": 1.01,
+     "lag_min": -12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "HRDP",
+   "coverage": 1.0,
+   "N": 0.976,
+   "neighbor": "BLYV",
+   "neighbor_km": 6.24,
+   "neighbors": [
+    {
+     "station": "BLYV",
+     "km": 6.24,
+     "S": 0.976,
+     "r_ref": 0.998,
+     "gain": 1.0,
+     "lag_min": 6
+    },
+    {
+     "station": "ELZV",
+     "km": 6.5,
+     "S": 0.951,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": 18
+    },
+    {
+     "station": "EZMV",
+     "km": 12.25,
+     "S": 0.947,
+     "r_ref": 0.996,
+     "gain": 1.05,
+     "lag_min": 24
+    },
+    {
+     "station": "PCCV",
+     "km": 18.12,
+     "S": 0.948,
+     "r_ref": 0.996,
+     "gain": 1.02,
+     "lag_min": 18
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "HREC",
+   "coverage": 0.95,
+   "N": 0.867,
+   "neighbor": "HRLY",
+   "neighbor_km": 5.26,
+   "neighbors": [
+    {
+     "station": "HRLY",
+     "km": 5.26,
+     "S": 0.867,
+     "r_ref": 0.96,
+     "gain": 0.89,
+     "lag_min": 24
+    },
+    {
+     "station": "HRBT",
+     "km": 9.69,
+     "S": 0.788,
+     "r_ref": 0.949,
+     "gain": 0.81,
+     "lag_min": 18
+    },
+    {
+     "station": "HRCS",
+     "km": 12.9,
+     "S": 0.776,
+     "r_ref": 0.94,
+     "gain": 0.77,
+     "lag_min": 24
+    },
+    {
+     "station": "BRDH",
+     "km": 14.0,
+     "S": 0.757,
+     "r_ref": 0.913,
+     "gain": 0.71,
+     "lag_min": 42
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "HRLY",
+   "coverage": 0.98,
+   "N": 0.884,
+   "neighbor": "HRBT",
+   "neighbor_km": 7.11,
+   "neighbors": [
+    {
+     "station": "HREC",
+     "km": 5.26,
+     "S": 0.873,
+     "r_ref": 0.96,
+     "gain": 1.04,
+     "lag_min": -24
+    },
+    {
+     "station": "HRBT",
+     "km": 7.11,
+     "S": 0.884,
+     "r_ref": 0.981,
+     "gain": 0.91,
+     "lag_min": -6
+    },
+    {
+     "station": "HRCS",
+     "km": 10.29,
+     "S": 0.874,
+     "r_ref": 0.978,
+     "gain": 0.88,
+     "lag_min": 0
+    },
+    {
+     "station": "BRDH",
+     "km": 12.82,
+     "S": 0.845,
+     "r_ref": 0.958,
+     "gain": 0.83,
+     "lag_min": 18
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.09,
+   "faults": []
+  },
+  {
+   "station": "HRNW",
+   "coverage": 1.0,
+   "N": 0.946,
+   "neighbor": "BKNV",
+   "neighbor_km": 3.86,
+   "neighbors": [
+    {
+     "station": "BKNV",
+     "km": 3.86,
+     "S": 0.946,
+     "r_ref": 0.989,
+     "gain": 0.95,
+     "lag_min": -12
+    },
+    {
+     "station": "LABV",
+     "km": 7.03,
+     "S": 0.918,
+     "r_ref": 0.989,
+     "gain": 0.95,
+     "lag_min": 6
+    },
+    {
+     "station": "BRDH",
+     "km": 8.7,
+     "S": 0.899,
+     "r_ref": 0.986,
+     "gain": 0.96,
+     "lag_min": 12
+    },
+    {
+     "station": "HRSW",
+     "km": 11.41,
+     "S": 0.882,
+     "r_ref": 0.977,
+     "gain": 1.03,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "HRSP",
+   "coverage": 0.97,
+   "N": 0.859,
+   "neighbor": "HRWC",
+   "neighbor_km": 5.42,
+   "neighbors": [
+    {
+     "station": "HRWC",
+     "km": 5.42,
+     "S": 0.859,
+     "r_ref": 0.946,
+     "gain": 0.87,
+     "lag_min": -30
+    },
+    {
+     "station": "BRDH",
+     "km": 8.05,
+     "S": 0.814,
+     "r_ref": 0.95,
+     "gain": 0.79,
+     "lag_min": 6
+    },
+    {
+     "station": "FTMV",
+     "km": 11.76,
+     "S": 0.777,
+     "r_ref": 0.94,
+     "gain": 0.78,
+     "lag_min": 6
+    },
+    {
+     "station": "LABV",
+     "km": 12.97,
+     "S": 0.813,
+     "r_ref": 0.955,
+     "gain": 0.8,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "HRSW",
+   "coverage": 0.96,
+   "N": 0.877,
+   "neighbor": "HRNW",
+   "neighbor_km": 11.41,
+   "neighbors": [
+    {
+     "station": "NMCV",
+     "km": 1.12,
+     "S": 0.859,
+     "r_ref": 0.955,
+     "gain": 0.86,
+     "lag_min": 0
+    },
+    {
+     "station": "LABV",
+     "km": 4.38,
+     "S": 0.843,
+     "r_ref": 0.954,
+     "gain": 0.86,
+     "lag_min": 12
+    },
+    {
+     "station": "BRDH",
+     "km": 9.35,
+     "S": 0.834,
+     "r_ref": 0.943,
+     "gain": 0.87,
+     "lag_min": 18
+    },
+    {
+     "station": "HRNW",
+     "km": 11.41,
+     "S": 0.877,
+     "r_ref": 0.977,
+     "gain": 0.93,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.07,
+   "faults": []
+  },
+  {
+   "station": "HRWC",
+   "coverage": 1.0,
+   "N": 0.864,
+   "neighbor": "LABV",
+   "neighbor_km": 8.3,
+   "neighbors": [
+    {
+     "station": "BRDH",
+     "km": 3.38,
+     "S": 0.858,
+     "r_ref": 0.933,
+     "gain": 0.88,
+     "lag_min": 36
+    },
+    {
+     "station": "HRSP",
+     "km": 5.42,
+     "S": 0.862,
+     "r_ref": 0.946,
+     "gain": 1.02,
+     "lag_min": 30
+    },
+    {
+     "station": "LABV",
+     "km": 8.3,
+     "S": 0.864,
+     "r_ref": 0.94,
+     "gain": 0.86,
+     "lag_min": 30
+    },
+    {
+     "station": "FTMV",
+     "km": 11.41,
+     "S": 0.834,
+     "r_ref": 0.927,
+     "gain": 0.84,
+     "lag_min": 30
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.08,
+   "faults": []
+  },
+  {
+   "station": "IHDM",
+   "coverage": 0.99,
+   "N": 0.971,
+   "neighbor": "LSPV",
+   "neighbor_km": 6.03,
+   "neighbors": [
+    {
+     "station": "LSPV",
+     "km": 6.03,
+     "S": 0.971,
+     "r_ref": 0.999,
+     "gain": 1.02,
+     "lag_min": 0
+    },
+    {
+     "station": "AXTV",
+     "km": 29.31,
+     "S": 0.869,
+     "r_ref": 0.971,
+     "gain": 0.78,
+     "lag_min": -66
+    },
+    {
+     "station": "HPKV",
+     "km": 29.8,
+     "S": 0.697,
+     "r_ref": 0.89,
+     "gain": 1.29,
+     "lag_min": -78
+    },
+    {
+     "station": "CNRC",
+     "km": 34.13,
+     "S": 0.831,
+     "r_ref": 0.969,
+     "gain": 1.1,
+     "lag_min": 90
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "JLMV",
+   "coverage": 1.0,
+   "N": 0.951,
+   "neighbor": "RESV",
+   "neighbor_km": 11.8,
+   "neighbors": [
+    {
+     "station": "NPHP",
+     "km": 2.13,
+     "S": 0.938,
+     "r_ref": 0.996,
+     "gain": 1.0,
+     "lag_min": -6
+    },
+    {
+     "station": "NPSC",
+     "km": 10.22,
+     "S": 0.884,
+     "r_ref": 0.987,
+     "gain": 0.97,
+     "lag_min": 36
+    },
+    {
+     "station": "SLRV",
+     "km": 11.19,
+     "S": 0.94,
+     "r_ref": 0.993,
+     "gain": 1.03,
+     "lag_min": 24
+    },
+    {
+     "station": "RESV",
+     "km": 11.8,
+     "S": 0.951,
+     "r_ref": 0.996,
+     "gain": 0.99,
+     "lag_min": -36
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "JPHV",
+   "coverage": 1.0,
+   "N": 0.911,
+   "neighbor": "CRAM",
+   "neighbor_km": 61.24,
+   "neighbors": [
+    {
+     "station": "ARPV",
+     "km": 23.45,
+     "S": 0.296,
+     "r_ref": 0.476,
+     "gain": 0.35,
+     "lag_min": -90
+    },
+    {
+     "station": "RICV",
+     "km": 36.96,
+     "S": 0.866,
+     "r_ref": 0.957,
+     "gain": 0.84,
+     "lag_min": -90
+    },
+    {
+     "station": "JSFV",
+     "km": 45.48,
+     "S": 0.904,
+     "r_ref": 0.986,
+     "gain": 1.14,
+     "lag_min": 180
+    },
+    {
+     "station": "CRAM",
+     "km": 61.24,
+     "S": 0.911,
+     "r_ref": 0.976,
+     "gain": 0.96,
+     "lag_min": 66
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.06,
+   "faults": []
+  },
+  {
+   "station": "JSFV",
+   "coverage": 1.0,
+   "N": 0.899,
+   "neighbor": "NPSK",
+   "neighbor_km": 23.55,
+   "neighbors": [
+    {
+     "station": "NPSK",
+     "km": 23.55,
+     "S": 0.899,
+     "r_ref": 0.984,
+     "gain": 0.94,
+     "lag_min": 60
+    },
+    {
+     "station": "CRAM",
+     "km": 33.26,
+     "S": 0.865,
+     "r_ref": 0.975,
+     "gain": 0.83,
+     "lag_min": -120
+    },
+    {
+     "station": "WRDV",
+     "km": 33.69,
+     "S": 0.869,
+     "r_ref": 0.974,
+     "gain": 0.85,
+     "lag_min": 108
+    },
+    {
+     "station": "NPLC",
+     "km": 33.78,
+     "S": 0.873,
+     "r_ref": 0.976,
+     "gain": 0.84,
+     "lag_min": 102
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.06,
+   "faults": []
+  },
+  {
+   "station": "KIPT",
+   "coverage": 1.0,
+   "N": 0.956,
+   "neighbor": "CBBT",
+   "neighbor_km": 18.14,
+   "neighbors": [
+    {
+     "station": "CBBT",
+     "km": 18.14,
+     "S": 0.956,
+     "r_ref": 0.996,
+     "gain": 0.94,
+     "lag_min": 18
+    },
+    {
+     "station": "CCHV",
+     "km": 27.93,
+     "S": 0.931,
+     "r_ref": 0.985,
+     "gain": 0.62,
+     "lag_min": 6
+    },
+    {
+     "station": "BRDH",
+     "km": 30.49,
+     "S": 0.884,
+     "r_ref": 0.97,
+     "gain": 1.01,
+     "lag_min": -18
+    },
+    {
+     "station": "HRWC",
+     "km": 31.26,
+     "S": 0.801,
+     "r_ref": 0.906,
+     "gain": 0.97,
+     "lag_min": -48
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "KMNV",
+   "coverage": 1.0,
+   "N": 0.983,
+   "neighbor": "ELZV",
+   "neighbor_km": 12.22,
+   "neighbors": [
+    {
+     "station": "EZMV",
+     "km": 9.61,
+     "S": 0.971,
+     "r_ref": 0.999,
+     "gain": 1.0,
+     "lag_min": 6
+    },
+    {
+     "station": "SWPT",
+     "km": 9.83,
+     "S": 0.971,
+     "r_ref": 0.998,
+     "gain": 1.05,
+     "lag_min": 12
+    },
+    {
+     "station": "ELZV",
+     "km": 12.22,
+     "S": 0.983,
+     "r_ref": 0.998,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "ELGV",
+     "km": 16.03,
+     "S": 0.968,
+     "r_ref": 0.999,
+     "gain": 0.98,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "LABV",
+   "coverage": 1.0,
+   "N": 0.97,
+   "neighbor": "NMCV",
+   "neighbor_km": 4.72,
+   "neighbors": [
+    {
+     "station": "HRSW",
+     "km": 4.38,
+     "S": 0.848,
+     "r_ref": 0.954,
+     "gain": 1.06,
+     "lag_min": -12
+    },
+    {
+     "station": "NMCV",
+     "km": 4.72,
+     "S": 0.97,
+     "r_ref": 0.998,
+     "gain": 0.99,
+     "lag_min": -12
+    },
+    {
+     "station": "BRDH",
+     "km": 4.97,
+     "S": 0.967,
+     "r_ref": 0.998,
+     "gain": 1.03,
+     "lag_min": 6
+    },
+    {
+     "station": "HRNW",
+     "km": 7.03,
+     "S": 0.92,
+     "r_ref": 0.989,
+     "gain": 1.04,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "LCEV",
+   "coverage": 0.98,
+   "N": 0.956,
+   "neighbor": "LHNV",
+   "neighbor_km": 10.33,
+   "neighbors": [
+    {
+     "station": "LHNV",
+     "km": 10.33,
+     "S": 0.956,
+     "r_ref": 0.995,
+     "gain": 1.07,
+     "lag_min": -24
+    },
+    {
+     "station": "VAPH",
+     "km": 11.84,
+     "S": 0.92,
+     "r_ref": 0.987,
+     "gain": 1.1,
+     "lag_min": -48
+    },
+    {
+     "station": "VALM",
+     "km": 11.98,
+     "S": 0.916,
+     "r_ref": 0.981,
+     "gain": 1.18,
+     "lag_min": -72
+    },
+    {
+     "station": "BBIV",
+     "km": 12.7,
+     "S": 0.896,
+     "r_ref": 0.971,
+     "gain": 1.24,
+     "lag_min": -102
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "LENM",
+   "coverage": 0.81,
+   "N": 0.225,
+   "neighbor": "DAHL",
+   "neighbor_km": 46.45,
+   "neighbors": [
+    {
+     "station": "SGSM",
+     "km": 32.41,
+     "S": 0.177,
+     "r_ref": 0.756,
+     "gain": 1.38,
+     "lag_min": 114
+    },
+    {
+     "station": "LEWI",
+     "km": 46.36,
+     "S": 0.156,
+     "r_ref": 0.755,
+     "gain": 1.43,
+     "lag_min": 126
+    },
+    {
+     "station": "DAHL",
+     "km": 46.45,
+     "S": 0.225,
+     "r_ref": 0.689,
+     "gain": 1.15,
+     "lag_min": 48
+    },
+    {
+     "station": "CNRC",
+     "km": 78.21,
+     "S": 0.207,
+     "r_ref": 0.737,
+     "gain": 1.23,
+     "lag_min": 180
+    }
+   ],
+   "verdict": "departs",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.27,
+   "faults": []
+  },
+  {
+   "station": "LEWI",
+   "coverage": 1.0,
+   "N": 0.931,
+   "neighbor": "SGSM",
+   "neighbor_km": 17.38,
+   "neighbors": [
+    {
+     "station": "SGSM",
+     "km": 17.38,
+     "S": 0.931,
+     "r_ref": 0.993,
+     "gain": 0.95,
+     "lag_min": -6
+    },
+    {
+     "station": "LENM",
+     "km": 46.36,
+     "S": 0.525,
+     "r_ref": 0.754,
+     "gain": 0.4,
+     "lag_min": -126
+    },
+    {
+     "station": "BISH",
+     "km": 47.89,
+     "S": 0.838,
+     "r_ref": 0.934,
+     "gain": 0.84,
+     "lag_min": -24
+    },
+    {
+     "station": "PRTV",
+     "km": 50.1,
+     "S": 0.774,
+     "r_ref": 0.967,
+     "gain": 0.94,
+     "lag_min": 78
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "LHNV",
+   "coverage": 1.0,
+   "N": 0.943,
+   "neighbor": "VAPH",
+   "neighbor_km": 2.02,
+   "neighbors": [
+    {
+     "station": "VAPH",
+     "km": 2.02,
+     "S": 0.943,
+     "r_ref": 0.994,
+     "gain": 1.03,
+     "lag_min": -24
+    },
+    {
+     "station": "VALM",
+     "km": 2.68,
+     "S": 0.941,
+     "r_ref": 0.993,
+     "gain": 1.11,
+     "lag_min": -48
+    },
+    {
+     "station": "BBIV",
+     "km": 3.4,
+     "S": 0.924,
+     "r_ref": 0.988,
+     "gain": 1.16,
+     "lag_min": -78
+    },
+    {
+     "station": "VASP",
+     "km": 5.86,
+     "S": 0.937,
+     "r_ref": 0.99,
+     "gain": 1.0,
+     "lag_min": -54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.06,
+   "faults": []
+  },
+  {
+   "station": "LONV",
+   "coverage": 1.0,
+   "N": 0.973,
+   "neighbor": "VAWC",
+   "neighbor_km": 3.32,
+   "neighbors": [
+    {
+     "station": "VACB",
+     "km": 2.94,
+     "S": 0.906,
+     "r_ref": 0.989,
+     "gain": 0.98,
+     "lag_min": -36
+    },
+    {
+     "station": "BCMV",
+     "km": 3.21,
+     "S": 0.969,
+     "r_ref": 0.998,
+     "gain": 1.0,
+     "lag_min": -18
+    },
+    {
+     "station": "VAWC",
+     "km": 3.32,
+     "S": 0.973,
+     "r_ref": 0.998,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "WNMV",
+     "km": 7.02,
+     "S": 0.819,
+     "r_ref": 0.921,
+     "gain": 1.11,
+     "lag_min": -60
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "LRBV",
+   "coverage": 1.0,
+   "N": 0.913,
+   "neighbor": "LHNV",
+   "neighbor_km": 23.86,
+   "neighbors": [
+    {
+     "station": "VALI",
+     "km": 18.55,
+     "S": 0.913,
+     "r_ref": 0.98,
+     "gain": 1.02,
+     "lag_min": 12
+    },
+    {
+     "station": "LHNV",
+     "km": 23.86,
+     "S": 0.913,
+     "r_ref": 0.978,
+     "gain": 1.29,
+     "lag_min": -60
+    },
+    {
+     "station": "VALM",
+     "km": 25.25,
+     "S": 0.87,
+     "r_ref": 0.952,
+     "gain": 1.41,
+     "lag_min": -108
+    },
+    {
+     "station": "VAPH",
+     "km": 25.37,
+     "S": 0.852,
+     "r_ref": 0.965,
+     "gain": 1.33,
+     "lag_min": -90
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.04,
+   "faults": []
+  },
+  {
+   "station": "LSPV",
+   "coverage": 0.78,
+   "N": 0.97,
+   "neighbor": "IHDM",
+   "neighbor_km": 6.03,
+   "neighbors": [
+    {
+     "station": "IHDM",
+     "km": 6.03,
+     "S": 0.97,
+     "r_ref": 0.999,
+     "gain": 0.98,
+     "lag_min": 0
+    },
+    {
+     "station": "CNRC",
+     "km": 30.8,
+     "S": 0.834,
+     "r_ref": 0.977,
+     "gain": 1.06,
+     "lag_min": 84
+    },
+    {
+     "station": "AXTV",
+     "km": 35.34,
+     "S": 0.831,
+     "r_ref": 0.963,
+     "gain": 0.78,
+     "lag_min": -66
+    },
+    {
+     "station": "HPKV",
+     "km": 35.83,
+     "S": 0.673,
+     "r_ref": 0.897,
+     "gain": 1.25,
+     "lag_min": -84
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "LTCV",
+   "coverage": 1.0,
+   "N": 0.983,
+   "neighbor": "VACL",
+   "neighbor_km": 6.71,
+   "neighbors": [
+    {
+     "station": "USLN-X",
+     "km": 0.0,
+     "S": 0.901,
+     "r_ref": 0.972,
+     "gain": 0.92,
+     "lag_min": 6
+    },
+    {
+     "station": "VACL",
+     "km": 6.71,
+     "S": 0.983,
+     "r_ref": 1.0,
+     "gain": 1.0,
+     "lag_min": -6
+    },
+    {
+     "station": "BBIV",
+     "km": 9.53,
+     "S": 0.957,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": 30
+    },
+    {
+     "station": "VALM",
+     "km": 10.5,
+     "S": 0.952,
+     "r_ref": 0.997,
+     "gain": 0.99,
+     "lag_min": 54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "MNPT",
+   "coverage": 1.0,
+   "N": 0.985,
+   "neighbor": "DPCV",
+   "neighbor_km": 6.61,
+   "neighbors": [
+    {
+     "station": "HRBB",
+     "km": 2.02,
+     "S": 0.978,
+     "r_ref": 0.999,
+     "gain": 0.99,
+     "lag_min": -6
+    },
+    {
+     "station": "PCCV",
+     "km": 4.44,
+     "S": 0.979,
+     "r_ref": 1.0,
+     "gain": 1.01,
+     "lag_min": 6
+    },
+    {
+     "station": "DPCV",
+     "km": 6.61,
+     "S": 0.985,
+     "r_ref": 0.999,
+     "gain": 0.95,
+     "lag_min": -6
+    },
+    {
+     "station": "HRBF",
+     "km": 10.51,
+     "S": 0.965,
+     "r_ref": 0.997,
+     "gain": 0.96,
+     "lag_min": -12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "NMCV",
+   "coverage": 0.97,
+   "N": 0.97,
+   "neighbor": "LABV",
+   "neighbor_km": 4.72,
+   "neighbors": [
+    {
+     "station": "HRSW",
+     "km": 1.12,
+     "S": 0.862,
+     "r_ref": 0.955,
+     "gain": 1.06,
+     "lag_min": 0
+    },
+    {
+     "station": "LABV",
+     "km": 4.72,
+     "S": 0.97,
+     "r_ref": 0.998,
+     "gain": 1.0,
+     "lag_min": 12
+    },
+    {
+     "station": "BRDH",
+     "km": 9.69,
+     "S": 0.948,
+     "r_ref": 0.995,
+     "gain": 1.04,
+     "lag_min": 18
+    },
+    {
+     "station": "HRNW",
+     "km": 11.75,
+     "S": 0.934,
+     "r_ref": 0.987,
+     "gain": 1.04,
+     "lag_min": 12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "NMDV",
+   "coverage": 1.0,
+   "N": 0.93,
+   "neighbor": "NRSV",
+   "neighbor_km": 19.19,
+   "neighbors": [
+    {
+     "station": "NRSV",
+     "km": 19.19,
+     "S": 0.93,
+     "r_ref": 0.989,
+     "gain": 1.12,
+     "lag_min": 42
+    },
+    {
+     "station": "RGIV",
+     "km": 34.79,
+     "S": 0.821,
+     "r_ref": 0.836,
+     "gain": 1.06,
+     "lag_min": 12
+    },
+    {
+     "station": "NPSC",
+     "km": 38.27,
+     "S": 0.884,
+     "r_ref": 0.965,
+     "gain": 1.17,
+     "lag_min": 90
+    },
+    {
+     "station": "SLRV",
+     "km": 39.23,
+     "S": 0.904,
+     "r_ref": 0.969,
+     "gain": 1.23,
+     "lag_min": 84
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.0,
+   "faults": []
+  },
+  {
+   "station": "NPHP",
+   "coverage": 1.0,
+   "N": 0.939,
+   "neighbor": "JLMV",
+   "neighbor_km": 2.13,
+   "neighbors": [
+    {
+     "station": "JLMV",
+     "km": 2.13,
+     "S": 0.939,
+     "r_ref": 0.996,
+     "gain": 0.99,
+     "lag_min": 6
+    },
+    {
+     "station": "RESV",
+     "km": 11.55,
+     "S": 0.921,
+     "r_ref": 0.993,
+     "gain": 0.98,
+     "lag_min": -30
+    },
+    {
+     "station": "NPSC",
+     "km": 12.35,
+     "S": 0.866,
+     "r_ref": 0.985,
+     "gain": 0.96,
+     "lag_min": 36
+    },
+    {
+     "station": "SLRV",
+     "km": 13.31,
+     "S": 0.908,
+     "r_ref": 0.99,
+     "gain": 1.02,
+     "lag_min": 30
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "NPLC",
+   "coverage": 1.0,
+   "N": 0.984,
+   "neighbor": "WRDV",
+   "neighbor_km": 3.0,
+   "neighbors": [
+    {
+     "station": "WRDV",
+     "km": 3.0,
+     "S": 0.984,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 6
+    },
+    {
+     "station": "NPSR",
+     "km": 8.01,
+     "S": 0.972,
+     "r_ref": 0.997,
+     "gain": 0.96,
+     "lag_min": -18
+    },
+    {
+     "station": "WRSV",
+     "km": 8.77,
+     "S": 0.936,
+     "r_ref": 0.986,
+     "gain": 1.01,
+     "lag_min": -18
+    },
+    {
+     "station": "NPHP",
+     "km": 15.51,
+     "S": 0.912,
+     "r_ref": 0.995,
+     "gain": 1.03,
+     "lag_min": 36
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "NPSC",
+   "coverage": 1.0,
+   "N": 0.907,
+   "neighbor": "SLRV",
+   "neighbor_km": 0.96,
+   "neighbors": [
+    {
+     "station": "SLRV",
+     "km": 0.96,
+     "S": 0.907,
+     "r_ref": 0.986,
+     "gain": 1.04,
+     "lag_min": -6
+    },
+    {
+     "station": "SWPT",
+     "km": 7.65,
+     "S": 0.877,
+     "r_ref": 0.988,
+     "gain": 1.04,
+     "lag_min": 0
+    },
+    {
+     "station": "FTMV",
+     "km": 8.3,
+     "S": 0.874,
+     "r_ref": 0.988,
+     "gain": 1.04,
+     "lag_min": 12
+    },
+    {
+     "station": "HMNV",
+     "km": 8.84,
+     "S": 0.877,
+     "r_ref": 0.988,
+     "gain": 1.03,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.09,
+   "faults": []
+  },
+  {
+   "station": "NPSK",
+   "coverage": 1.0,
+   "N": 0.945,
+   "neighbor": "NPLC",
+   "neighbor_km": 24.12,
+   "neighbors": [
+    {
+     "station": "JSFV",
+     "km": 23.55,
+     "S": 0.904,
+     "r_ref": 0.984,
+     "gain": 1.03,
+     "lag_min": -60
+    },
+    {
+     "station": "WRDV",
+     "km": 24.03,
+     "S": 0.943,
+     "r_ref": 0.989,
+     "gain": 0.9,
+     "lag_min": 48
+    },
+    {
+     "station": "NPLC",
+     "km": 24.12,
+     "S": 0.945,
+     "r_ref": 0.99,
+     "gain": 0.89,
+     "lag_min": 36
+    },
+    {
+     "station": "RESV",
+     "km": 26.89,
+     "S": 0.926,
+     "r_ref": 0.984,
+     "gain": 0.91,
+     "lag_min": 42
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.03,
+   "faults": []
+  },
+  {
+   "station": "NPSR",
+   "coverage": 1.0,
+   "N": 0.972,
+   "neighbor": "NPLC",
+   "neighbor_km": 8.01,
+   "neighbors": [
+    {
+     "station": "WRSV",
+     "km": 3.0,
+     "S": 0.944,
+     "r_ref": 0.987,
+     "gain": 1.05,
+     "lag_min": 0
+    },
+    {
+     "station": "WRDV",
+     "km": 5.25,
+     "S": 0.969,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": 24
+    },
+    {
+     "station": "NPLC",
+     "km": 8.01,
+     "S": 0.972,
+     "r_ref": 0.997,
+     "gain": 1.03,
+     "lag_min": 18
+    },
+    {
+     "station": "NPHP",
+     "km": 20.43,
+     "S": 0.905,
+     "r_ref": 0.991,
+     "gain": 1.07,
+     "lag_min": 54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.0,
+   "faults": []
+  },
+  {
+   "station": "NRSV",
+   "coverage": 1.0,
+   "N": 0.956,
+   "neighbor": "SLRV",
+   "neighbor_km": 21.11,
+   "neighbors": [
+    {
+     "station": "RGIV",
+     "km": 16.67,
+     "S": 0.809,
+     "r_ref": 0.816,
+     "gain": 0.92,
+     "lag_min": -30
+    },
+    {
+     "station": "NMDV",
+     "km": 19.19,
+     "S": 0.932,
+     "r_ref": 0.989,
+     "gain": 0.88,
+     "lag_min": -42
+    },
+    {
+     "station": "NPSC",
+     "km": 20.14,
+     "S": 0.936,
+     "r_ref": 0.983,
+     "gain": 1.05,
+     "lag_min": 42
+    },
+    {
+     "station": "SLRV",
+     "km": 21.11,
+     "S": 0.956,
+     "r_ref": 0.982,
+     "gain": 1.1,
+     "lag_min": 36
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "NSWV",
+   "coverage": 1.0,
+   "N": 0.835,
+   "neighbor": "HHMH",
+   "neighbor_km": 38.42,
+   "neighbors": [
+    {
+     "station": "WHLH",
+     "km": 33.7,
+     "S": 0.784,
+     "r_ref": 0.903,
+     "gain": 0.99,
+     "lag_min": -6
+    },
+    {
+     "station": "WCKV",
+     "km": 34.05,
+     "S": 0.802,
+     "r_ref": 0.948,
+     "gain": 1.02,
+     "lag_min": 24
+    },
+    {
+     "station": "WMPT",
+     "km": 37.85,
+     "S": 0.809,
+     "r_ref": 0.965,
+     "gain": 1.06,
+     "lag_min": -6
+    },
+    {
+     "station": "HHMH",
+     "km": 38.42,
+     "S": 0.835,
+     "r_ref": 0.961,
+     "gain": 0.88,
+     "lag_min": 96
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.09,
+   "faults": []
+  },
+  {
+   "station": "ONAV",
+   "coverage": 0.98,
+   "N": 0.879,
+   "neighbor": "SAXV",
+   "neighbor_km": 33.07,
+   "neighbors": [
+    {
+     "station": "PRTV",
+     "km": 25.4,
+     "S": 0.824,
+     "r_ref": 0.967,
+     "gain": 1.03,
+     "lag_min": -18
+    },
+    {
+     "station": "SAXV",
+     "km": 33.07,
+     "S": 0.879,
+     "r_ref": 0.978,
+     "gain": 0.85,
+     "lag_min": -42
+    },
+    {
+     "station": "CRSM",
+     "km": 36.8,
+     "S": 0.844,
+     "r_ref": 0.988,
+     "gain": 0.96,
+     "lag_min": -54
+    },
+    {
+     "station": "USAR",
+     "km": 36.8,
+     "S": 0.844,
+     "r_ref": 0.988,
+     "gain": 0.96,
+     "lag_min": -54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "PCCV",
+   "coverage": 0.98,
+   "N": 0.984,
+   "neighbor": "ELGV",
+   "neighbor_km": 7.22,
+   "neighbors": [
+    {
+     "station": "MNPT",
+     "km": 4.44,
+     "S": 0.979,
+     "r_ref": 1.0,
+     "gain": 0.99,
+     "lag_min": -6
+    },
+    {
+     "station": "HRBB",
+     "km": 6.46,
+     "S": 0.968,
+     "r_ref": 0.999,
+     "gain": 0.98,
+     "lag_min": -12
+    },
+    {
+     "station": "EZMV",
+     "km": 6.75,
+     "S": 0.978,
+     "r_ref": 0.999,
+     "gain": 1.03,
+     "lag_min": 6
+    },
+    {
+     "station": "ELGV",
+     "km": 7.22,
+     "S": 0.984,
+     "r_ref": 1.0,
+     "gain": 1.01,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "PRLL",
+   "coverage": 1.0,
+   "N": 0.923,
+   "neighbor": "WSPV",
+   "neighbor_km": 21.82,
+   "neighbors": [
+    {
+     "station": "WSPV",
+     "km": 21.82,
+     "S": 0.923,
+     "r_ref": 0.98,
+     "gain": 0.91,
+     "lag_min": 174
+    },
+    {
+     "station": "YRCG",
+     "km": 64.94,
+     "S": 0.579,
+     "r_ref": 0.77,
+     "gain": 0.81,
+     "lag_min": 180
+    },
+    {
+     "station": "HRBT",
+     "km": 76.17,
+     "S": 0.562,
+     "r_ref": 0.762,
+     "gain": 0.82,
+     "lag_min": 180
+    },
+    {
+     "station": "HRLY",
+     "km": 80.93,
+     "S": 0.554,
+     "r_ref": 0.714,
+     "gain": 0.83,
+     "lag_min": 180
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.05,
+   "faults": []
+  },
+  {
+   "station": "PRTV",
+   "coverage": 0.99,
+   "N": 0.943,
+   "neighbor": "CRSM",
+   "neighbor_km": 20.18,
+   "neighbors": [
+    {
+     "station": "CRSM",
+     "km": 20.18,
+     "S": 0.943,
+     "r_ref": 0.974,
+     "gain": 0.89,
+     "lag_min": -36
+    },
+    {
+     "station": "USAR",
+     "km": 20.18,
+     "S": 0.943,
+     "r_ref": 0.974,
+     "gain": 0.89,
+     "lag_min": -36
+    },
+    {
+     "station": "ONAV",
+     "km": 25.4,
+     "S": 0.816,
+     "r_ref": 0.967,
+     "gain": 0.91,
+     "lag_min": 18
+    },
+    {
+     "station": "SAXV",
+     "km": 26.16,
+     "S": 0.878,
+     "r_ref": 0.918,
+     "gain": 0.75,
+     "lag_min": -24
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "RAPV",
+   "coverage": 0.99,
+   "N": 0.744,
+   "neighbor": "WMPT",
+   "neighbor_km": 70.46,
+   "neighbors": [
+    {
+     "station": "WMPT",
+     "km": 70.46,
+     "S": 0.744,
+     "r_ref": 0.974,
+     "gain": 1.18,
+     "lag_min": 180
+    },
+    {
+     "station": "WCKV",
+     "km": 80.21,
+     "S": 0.698,
+     "r_ref": 0.955,
+     "gain": 1.13,
+     "lag_min": 180
+    },
+    {
+     "station": "RPLP",
+     "km": 80.64,
+     "S": 0.73,
+     "r_ref": 0.965,
+     "gain": 1.13,
+     "lag_min": 180
+    },
+    {
+     "station": "FEDV",
+     "km": 90.7,
+     "S": 0.463,
+     "r_ref": 0.56,
+     "gain": 0.3,
+     "lag_min": -180
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.04,
+   "faults": []
+  },
+  {
+   "station": "RDIV",
+   "coverage": 0.0,
+   "N": null,
+   "neighbor": null,
+   "neighbor_km": null,
+   "neighbors": [],
+   "verdict": "not assessed",
+   "why": "too few readings in the last 72 h"
+  },
+  {
+   "station": "RESV",
+   "coverage": 1.0,
+   "N": 0.96,
+   "neighbor": "SMSV",
+   "neighbor_km": 7.03,
+   "neighbors": [
+    {
+     "station": "SMSV",
+     "km": 7.03,
+     "S": 0.96,
+     "r_ref": 0.998,
+     "gain": 0.96,
+     "lag_min": -12
+    },
+    {
+     "station": "NPHP",
+     "km": 11.55,
+     "S": 0.918,
+     "r_ref": 0.993,
+     "gain": 1.0,
+     "lag_min": 30
+    },
+    {
+     "station": "JLMV",
+     "km": 11.8,
+     "S": 0.95,
+     "r_ref": 0.996,
+     "gain": 1.0,
+     "lag_min": 36
+    },
+    {
+     "station": "WRDV",
+     "km": 16.04,
+     "S": 0.955,
+     "r_ref": 0.994,
+     "gain": 0.97,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.03,
+   "faults": []
+  },
+  {
+   "station": "RGIV",
+   "coverage": 0.79,
+   "N": 0.826,
+   "neighbor": "NPSC",
+   "neighbor_km": 14.74,
+   "neighbors": [
+    {
+     "station": "JLMV",
+     "km": 13.38,
+     "S": 0.774,
+     "r_ref": 0.853,
+     "gain": 0.82,
+     "lag_min": 36
+    },
+    {
+     "station": "NPHP",
+     "km": 14.72,
+     "S": 0.757,
+     "r_ref": 0.853,
+     "gain": 0.83,
+     "lag_min": 36
+    },
+    {
+     "station": "NPSC",
+     "km": 14.74,
+     "S": 0.826,
+     "r_ref": 0.835,
+     "gain": 0.79,
+     "lag_min": 72
+    },
+    {
+     "station": "SLRV",
+     "km": 15.7,
+     "S": 0.78,
+     "r_ref": 0.853,
+     "gain": 0.85,
+     "lag_min": 66
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.04,
+   "faults": []
+  },
+  {
+   "station": "RICV",
+   "coverage": 0.99,
+   "N": 0.871,
+   "neighbor": "JPHV",
+   "neighbor_km": 36.96,
+   "neighbors": [
+    {
+     "station": "JPHV",
+     "km": 36.96,
+     "S": 0.871,
+     "r_ref": 0.957,
+     "gain": 1.09,
+     "lag_min": 90
+    },
+    {
+     "station": "ARPV",
+     "km": 52.12,
+     "S": 0.29,
+     "r_ref": 0.654,
+     "gain": 0.54,
+     "lag_min": 0
+    },
+    {
+     "station": "JSFV",
+     "km": 82.1,
+     "S": 0.62,
+     "r_ref": 0.804,
+     "gain": 1.06,
+     "lag_min": 180
+    },
+    {
+     "station": "CRAM",
+     "km": 97.86,
+     "S": 0.851,
+     "r_ref": 0.949,
+     "gain": 1.07,
+     "lag_min": 156
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.12,
+   "faults": []
+  },
+  {
+   "station": "RPLP",
+   "coverage": 1.0,
+   "N": 0.967,
+   "neighbor": "WCKV",
+   "neighbor_km": 7.28,
+   "neighbors": [
+    {
+     "station": "WCKV",
+     "km": 7.28,
+     "S": 0.967,
+     "r_ref": 0.998,
+     "gain": 1.01,
+     "lag_min": 12
+    },
+    {
+     "station": "WMPT",
+     "km": 15.2,
+     "S": 0.949,
+     "r_ref": 0.993,
+     "gain": 1.03,
+     "lag_min": -18
+    },
+    {
+     "station": "WHLH",
+     "km": 23.22,
+     "S": 0.882,
+     "r_ref": 0.979,
+     "gain": 0.98,
+     "lag_min": -18
+    },
+    {
+     "station": "HHMH",
+     "km": 29.1,
+     "S": 0.857,
+     "r_ref": 0.976,
+     "gain": 0.84,
+     "lag_min": 84
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.0,
+   "faults": []
+  },
+  {
+   "station": "SAXV",
+   "coverage": 0.98,
+   "N": 0.915,
+   "neighbor": "CRSM",
+   "neighbor_km": 16.63,
+   "neighbors": [
+    {
+     "station": "CRSM",
+     "km": 16.63,
+     "S": 0.915,
+     "r_ref": 0.98,
+     "gain": 1.09,
+     "lag_min": -12
+    },
+    {
+     "station": "USAR",
+     "km": 16.63,
+     "S": 0.915,
+     "r_ref": 0.98,
+     "gain": 1.09,
+     "lag_min": -12
+    },
+    {
+     "station": "PRTV",
+     "km": 26.16,
+     "S": 0.866,
+     "r_ref": 0.918,
+     "gain": 1.13,
+     "lag_min": 24
+    },
+    {
+     "station": "ONAV",
+     "km": 33.07,
+     "S": 0.88,
+     "r_ref": 0.978,
+     "gain": 1.12,
+     "lag_min": 42
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.05,
+   "faults": []
+  },
+  {
+   "station": "SGSM",
+   "coverage": 0.99,
+   "N": 0.931,
+   "neighbor": "LEWI",
+   "neighbor_km": 17.38,
+   "neighbors": [
+    {
+     "station": "LEWI",
+     "km": 17.38,
+     "S": 0.931,
+     "r_ref": 0.993,
+     "gain": 1.04,
+     "lag_min": 6
+    },
+    {
+     "station": "LENM",
+     "km": 32.41,
+     "S": 0.553,
+     "r_ref": 0.756,
+     "gain": 0.41,
+     "lag_min": -114
+    },
+    {
+     "station": "BISH",
+     "km": 52.08,
+     "S": 0.843,
+     "r_ref": 0.963,
+     "gain": 0.91,
+     "lag_min": -18
+    },
+    {
+     "station": "SLIM",
+     "km": 55.59,
+     "S": 0.898,
+     "r_ref": 0.987,
+     "gain": 1.06,
+     "lag_min": -48
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "SLIM",
+   "coverage": 1.0,
+   "N": 0.936,
+   "neighbor": "LEWI",
+   "neighbor_km": 51.4,
+   "neighbors": [
+    {
+     "station": "BISH",
+     "km": 40.64,
+     "S": 0.837,
+     "r_ref": 0.96,
+     "gain": 0.85,
+     "lag_min": 30
+    },
+    {
+     "station": "LEWI",
+     "km": 51.4,
+     "S": 0.936,
+     "r_ref": 0.979,
+     "gain": 0.96,
+     "lag_min": 48
+    },
+    {
+     "station": "SGSM",
+     "km": 55.59,
+     "S": 0.897,
+     "r_ref": 0.987,
+     "gain": 0.92,
+     "lag_min": 48
+    },
+    {
+     "station": "CRSM",
+     "km": 66.84,
+     "S": 0.751,
+     "r_ref": 0.921,
+     "gain": 0.8,
+     "lag_min": 96
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "SLRV",
+   "coverage": 0.95,
+   "N": 0.942,
+   "neighbor": "HMNV",
+   "neighbor_km": 9.77,
+   "neighbors": [
+    {
+     "station": "NPSC",
+     "km": 0.96,
+     "S": 0.908,
+     "r_ref": 0.986,
+     "gain": 0.94,
+     "lag_min": 6
+    },
+    {
+     "station": "SWPT",
+     "km": 8.58,
+     "S": 0.938,
+     "r_ref": 0.992,
+     "gain": 0.99,
+     "lag_min": 6
+    },
+    {
+     "station": "FTMV",
+     "km": 9.23,
+     "S": 0.933,
+     "r_ref": 0.991,
+     "gain": 1.0,
+     "lag_min": 24
+    },
+    {
+     "station": "HMNV",
+     "km": 9.77,
+     "S": 0.942,
+     "r_ref": 0.991,
+     "gain": 0.98,
+     "lag_min": 12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.05,
+   "faults": []
+  },
+  {
+   "station": "SMSV",
+   "coverage": 0.99,
+   "N": 0.963,
+   "neighbor": "WRDV",
+   "neighbor_km": 20.26,
+   "neighbors": [
+    {
+     "station": "RESV",
+     "km": 7.03,
+     "S": 0.96,
+     "r_ref": 0.998,
+     "gain": 1.04,
+     "lag_min": 12
+    },
+    {
+     "station": "NPHP",
+     "km": 16.82,
+     "S": 0.906,
+     "r_ref": 0.992,
+     "gain": 1.04,
+     "lag_min": 42
+    },
+    {
+     "station": "JLMV",
+     "km": 17.07,
+     "S": 0.931,
+     "r_ref": 0.994,
+     "gain": 1.04,
+     "lag_min": 48
+    },
+    {
+     "station": "WRDV",
+     "km": 20.26,
+     "S": 0.963,
+     "r_ref": 0.993,
+     "gain": 1.01,
+     "lag_min": 12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "SWPT",
+   "coverage": 1.0,
+   "N": 0.981,
+   "neighbor": "FTMV",
+   "neighbor_km": 6.73,
+   "neighbors": [
+    {
+     "station": "FTMV",
+     "km": 6.73,
+     "S": 0.981,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 18
+    },
+    {
+     "station": "NPSC",
+     "km": 7.65,
+     "S": 0.879,
+     "r_ref": 0.988,
+     "gain": 0.94,
+     "lag_min": 0
+    },
+    {
+     "station": "SLRV",
+     "km": 8.58,
+     "S": 0.938,
+     "r_ref": 0.992,
+     "gain": 0.99,
+     "lag_min": -6
+    },
+    {
+     "station": "KMNV",
+     "km": 9.83,
+     "S": 0.971,
+     "r_ref": 0.998,
+     "gain": 0.95,
+     "lag_min": -12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "THAV",
+   "coverage": 1.0,
+   "N": 0.976,
+   "neighbor": "VASP",
+   "neighbor_km": 3.49,
+   "neighbors": [
+    {
+     "station": "VASP",
+     "km": 3.49,
+     "S": 0.976,
+     "r_ref": 0.996,
+     "gain": 1.03,
+     "lag_min": 6
+    },
+    {
+     "station": "LHNV",
+     "km": 8.45,
+     "S": 0.94,
+     "r_ref": 0.994,
+     "gain": 1.01,
+     "lag_min": 60
+    },
+    {
+     "station": "VAPH",
+     "km": 8.59,
+     "S": 0.956,
+     "r_ref": 0.995,
+     "gain": 1.05,
+     "lag_min": 30
+    },
+    {
+     "station": "VALM",
+     "km": 10.05,
+     "S": 0.926,
+     "r_ref": 0.992,
+     "gain": 1.13,
+     "lag_min": 12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "TPLD",
+   "coverage": 0.99,
+   "N": 0.976,
+   "neighbor": "WRVV",
+   "neighbor_km": 13.1,
+   "neighbors": [
+    {
+     "station": "WRVV",
+     "km": 13.1,
+     "S": 0.976,
+     "r_ref": 0.999,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "HHMH",
+     "km": 22.93,
+     "S": 0.898,
+     "r_ref": 0.979,
+     "gain": 1.15,
+     "lag_min": -6
+    },
+    {
+     "station": "WHLH",
+     "km": 23.35,
+     "S": 0.783,
+     "r_ref": 0.891,
+     "gain": 1.23,
+     "lag_min": -108
+    },
+    {
+     "station": "YRCG",
+     "km": 28.49,
+     "S": 0.955,
+     "r_ref": 0.988,
+     "gain": 0.99,
+     "lag_min": -18
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "USAR",
+   "coverage": 1.0,
+   "N": 1.0,
+   "neighbor": "CRSM",
+   "neighbor_km": 0.13,
+   "neighbors": [
+    {
+     "station": "CRSM",
+     "km": 0.13,
+     "S": 1.0,
+     "r_ref": 1.0,
+     "gain": 1.0,
+     "lag_min": 0
+    },
+    {
+     "station": "SAXV",
+     "km": 16.63,
+     "S": 0.916,
+     "r_ref": 0.98,
+     "gain": 0.88,
+     "lag_min": 12
+    },
+    {
+     "station": "PRTV",
+     "km": 20.18,
+     "S": 0.935,
+     "r_ref": 0.974,
+     "gain": 1.07,
+     "lag_min": 36
+    },
+    {
+     "station": "BISH",
+     "km": 33.21,
+     "S": 0.884,
+     "r_ref": 0.989,
+     "gain": 1.01,
+     "lag_min": -66
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.0,
+   "faults": []
+  },
+  {
+   "station": "USBB",
+   "coverage": 0.76,
+   "N": null,
+   "neighbor": null,
+   "neighbor_km": null,
+   "neighbors": [],
+   "verdict": "not assessed",
+   "why": "no neighbor by water with enough readings"
+  },
+  {
+   "station": "USLN-X",
+   "coverage": 0.91,
+   "N": 0.91,
+   "neighbor": "VACL",
+   "neighbor_km": 6.71,
+   "neighbors": [
+    {
+     "station": "LTCV",
+     "km": 0.0,
+     "S": 0.903,
+     "r_ref": 0.972,
+     "gain": 1.03,
+     "lag_min": -6
+    },
+    {
+     "station": "VACL",
+     "km": 6.71,
+     "S": 0.91,
+     "r_ref": 0.972,
+     "gain": 1.07,
+     "lag_min": -6
+    },
+    {
+     "station": "BBIV",
+     "km": 9.53,
+     "S": 0.895,
+     "r_ref": 0.972,
+     "gain": 1.11,
+     "lag_min": 24
+    },
+    {
+     "station": "VALM",
+     "km": 10.5,
+     "S": 0.901,
+     "r_ref": 0.971,
+     "gain": 1.02,
+     "lag_min": 54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "VACB",
+   "coverage": 1.0,
+   "N": 0.924,
+   "neighbor": "BCMV",
+   "neighbor_km": 3.58,
+   "neighbors": [
+    {
+     "station": "LONV",
+     "km": 2.94,
+     "S": 0.902,
+     "r_ref": 0.989,
+     "gain": 1.0,
+     "lag_min": 36
+    },
+    {
+     "station": "BCMV",
+     "km": 3.58,
+     "S": 0.924,
+     "r_ref": 0.994,
+     "gain": 1.0,
+     "lag_min": 18
+    },
+    {
+     "station": "VAWC",
+     "km": 6.2,
+     "S": 0.888,
+     "r_ref": 0.989,
+     "gain": 0.99,
+     "lag_min": 36
+    },
+    {
+     "station": "WNMV",
+     "km": 7.38,
+     "S": 0.886,
+     "r_ref": 0.942,
+     "gain": 1.15,
+     "lag_min": -24
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.07,
+   "faults": []
+  },
+  {
+   "station": "VACL",
+   "coverage": 1.0,
+   "N": 0.982,
+   "neighbor": "LTCV",
+   "neighbor_km": 6.71,
+   "neighbors": [
+    {
+     "station": "LTCV",
+     "km": 6.71,
+     "S": 0.982,
+     "r_ref": 1.0,
+     "gain": 1.0,
+     "lag_min": 6
+    },
+    {
+     "station": "USLN-X",
+     "km": 6.71,
+     "S": 0.907,
+     "r_ref": 0.972,
+     "gain": 0.89,
+     "lag_min": 6
+    },
+    {
+     "station": "BBIV",
+     "km": 7.71,
+     "S": 0.957,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": 30
+    },
+    {
+     "station": "VALM",
+     "km": 8.69,
+     "S": 0.958,
+     "r_ref": 0.997,
+     "gain": 1.0,
+     "lag_min": 60
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "VALI",
+   "coverage": 0.94,
+   "N": 0.913,
+   "neighbor": "LRBV",
+   "neighbor_km": 18.55,
+   "neighbors": [
+    {
+     "station": "LRBV",
+     "km": 18.55,
+     "S": 0.913,
+     "r_ref": 0.98,
+     "gain": 0.94,
+     "lag_min": -12
+    },
+    {
+     "station": "LHNV",
+     "km": 38.77,
+     "S": 0.891,
+     "r_ref": 0.962,
+     "gain": 1.24,
+     "lag_min": -72
+    },
+    {
+     "station": "VALM",
+     "km": 40.15,
+     "S": 0.863,
+     "r_ref": 0.937,
+     "gain": 1.37,
+     "lag_min": -120
+    },
+    {
+     "station": "VAPH",
+     "km": 40.28,
+     "S": 0.858,
+     "r_ref": 0.946,
+     "gain": 1.28,
+     "lag_min": -102
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "VALM",
+   "coverage": 1.0,
+   "N": 0.959,
+   "neighbor": "BBIV",
+   "neighbor_km": 0.98,
+   "neighbors": [
+    {
+     "station": "BBIV",
+     "km": 0.98,
+     "S": 0.959,
+     "r_ref": 0.998,
+     "gain": 1.04,
+     "lag_min": -30
+    },
+    {
+     "station": "LHNV",
+     "km": 2.68,
+     "S": 0.941,
+     "r_ref": 0.993,
+     "gain": 0.89,
+     "lag_min": 48
+    },
+    {
+     "station": "VAPH",
+     "km": 4.15,
+     "S": 0.958,
+     "r_ref": 0.992,
+     "gain": 0.92,
+     "lag_min": 24
+    },
+    {
+     "station": "VASP",
+     "km": 7.46,
+     "S": 0.919,
+     "r_ref": 0.989,
+     "gain": 0.9,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "VALR",
+   "coverage": 0.44,
+   "N": 0.012,
+   "neighbor": "USLN-X",
+   "neighbor_km": 5.07,
+   "neighbors": [
+    {
+     "station": "LTCV",
+     "km": 5.07,
+     "S": 0.009,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "USLN-X",
+     "km": 5.07,
+     "S": 0.012,
+     "r_ref": 0.97,
+     "gain": 0.93,
+     "lag_min": 0
+    },
+    {
+     "station": "VACL",
+     "km": 6.31,
+     "S": 0.009,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": -6
+    },
+    {
+     "station": "BBIV",
+     "km": 9.08,
+     "S": 0.01,
+     "r_ref": 0.997,
+     "gain": 1.04,
+     "lag_min": 24
+    }
+   ],
+   "verdict": "departs",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 10.07,
+   "faults": []
+  },
+  {
+   "station": "VAPH",
+   "coverage": 0.4,
+   "N": 0.962,
+   "neighbor": "VASP",
+   "neighbor_km": 6.0,
+   "neighbors": [
+    {
+     "station": "LHNV",
+     "km": 2.02,
+     "S": 0.941,
+     "r_ref": 0.994,
+     "gain": 0.96,
+     "lag_min": 24
+    },
+    {
+     "station": "VALM",
+     "km": 4.15,
+     "S": 0.958,
+     "r_ref": 0.992,
+     "gain": 1.07,
+     "lag_min": -24
+    },
+    {
+     "station": "BBIV",
+     "km": 4.81,
+     "S": 0.947,
+     "r_ref": 0.985,
+     "gain": 1.11,
+     "lag_min": -48
+    },
+    {
+     "station": "VASP",
+     "km": 6.0,
+     "S": 0.962,
+     "r_ref": 0.998,
+     "gain": 0.97,
+     "lag_min": -24
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "VASP",
+   "coverage": 1.0,
+   "N": 0.976,
+   "neighbor": "THAV",
+   "neighbor_km": 3.49,
+   "neighbors": [
+    {
+     "station": "THAV",
+     "km": 3.49,
+     "S": 0.976,
+     "r_ref": 0.996,
+     "gain": 0.97,
+     "lag_min": -6
+    },
+    {
+     "station": "LHNV",
+     "km": 5.86,
+     "S": 0.935,
+     "r_ref": 0.99,
+     "gain": 0.98,
+     "lag_min": 54
+    },
+    {
+     "station": "VAPH",
+     "km": 6.0,
+     "S": 0.963,
+     "r_ref": 0.998,
+     "gain": 1.02,
+     "lag_min": 24
+    },
+    {
+     "station": "VALM",
+     "km": 7.46,
+     "S": 0.919,
+     "r_ref": 0.989,
+     "gain": 1.09,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.02,
+   "faults": []
+  },
+  {
+   "station": "VAWC",
+   "coverage": 1.0,
+   "N": 0.973,
+   "neighbor": "LONV",
+   "neighbor_km": 3.32,
+   "neighbors": [
+    {
+     "station": "LONV",
+     "km": 3.32,
+     "S": 0.973,
+     "r_ref": 0.998,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "VACB",
+     "km": 6.2,
+     "S": 0.891,
+     "r_ref": 0.989,
+     "gain": 0.99,
+     "lag_min": -36
+    },
+    {
+     "station": "BCMV",
+     "km": 6.48,
+     "S": 0.954,
+     "r_ref": 0.997,
+     "gain": 1.01,
+     "lag_min": -18
+    },
+    {
+     "station": "VALM",
+     "km": 8.3,
+     "S": 0.944,
+     "r_ref": 0.993,
+     "gain": 1.11,
+     "lag_min": 6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  },
+  {
+   "station": "WACH",
+   "coverage": 1.0,
+   "N": 0.968,
+   "neighbor": "CCHV",
+   "neighbor_km": 44.35,
+   "neighbors": [
+    {
+     "station": "CHIV",
+     "km": 42.7,
+     "S": 0.927,
+     "r_ref": 0.987,
+     "gain": 1.35,
+     "lag_min": 36
+    },
+    {
+     "station": "CCHV",
+     "km": 44.35,
+     "S": 0.968,
+     "r_ref": 0.995,
+     "gain": 0.89,
+     "lag_min": -12
+    },
+    {
+     "station": "KIPT",
+     "km": 71.37,
+     "S": 0.907,
+     "r_ref": 0.981,
+     "gain": 1.42,
+     "lag_min": -18
+    },
+    {
+     "station": "CBBT",
+     "km": 79.36,
+     "S": 0.929,
+     "r_ref": 0.982,
+     "gain": 1.35,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "WADC",
+   "coverage": 1.0,
+   "N": 0.991,
+   "neighbor": "BPAD",
+   "neighbor_km": 2.34,
+   "neighbors": [
+    {
+     "station": "BPAD",
+     "km": 2.34,
+     "S": 0.991,
+     "r_ref": 1.0,
+     "gain": 0.99,
+     "lag_min": 0
+    },
+    {
+     "station": "ALEV",
+     "km": 5.97,
+     "S": 0.981,
+     "r_ref": 1.0,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "AXTV",
+     "km": 8.24,
+     "S": 0.978,
+     "r_ref": 0.999,
+     "gain": 1.03,
+     "lag_min": 6
+    },
+    {
+     "station": "GTND",
+     "km": 8.79,
+     "S": 0.981,
+     "r_ref": 0.999,
+     "gain": 0.99,
+     "lag_min": 0
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "WCKV",
+   "coverage": 0.98,
+   "N": 0.968,
+   "neighbor": "RPLP",
+   "neighbor_km": 7.28,
+   "neighbors": [
+    {
+     "station": "RPLP",
+     "km": 7.28,
+     "S": 0.968,
+     "r_ref": 0.998,
+     "gain": 0.99,
+     "lag_min": -12
+    },
+    {
+     "station": "WMPT",
+     "km": 14.77,
+     "S": 0.948,
+     "r_ref": 0.994,
+     "gain": 1.02,
+     "lag_min": -30
+    },
+    {
+     "station": "WHLH",
+     "km": 15.95,
+     "S": 0.897,
+     "r_ref": 0.983,
+     "gain": 0.98,
+     "lag_min": -30
+    },
+    {
+     "station": "HHMH",
+     "km": 21.83,
+     "S": 0.865,
+     "r_ref": 0.978,
+     "gain": 0.84,
+     "lag_min": 72
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.0,
+   "faults": []
+  },
+  {
+   "station": "WHLH",
+   "coverage": 0.99,
+   "N": 0.894,
+   "neighbor": "WCKV",
+   "neighbor_km": 15.95,
+   "neighbors": [
+    {
+     "station": "HHMH",
+     "km": 6.89,
+     "S": 0.827,
+     "r_ref": 0.958,
+     "gain": 0.83,
+     "lag_min": 102
+    },
+    {
+     "station": "WCKV",
+     "km": 15.95,
+     "S": 0.894,
+     "r_ref": 0.983,
+     "gain": 0.99,
+     "lag_min": 30
+    },
+    {
+     "station": "RPLP",
+     "km": 23.22,
+     "S": 0.879,
+     "r_ref": 0.979,
+     "gain": 0.97,
+     "lag_min": 18
+    },
+    {
+     "station": "TPLD",
+     "km": 23.35,
+     "S": 0.761,
+     "r_ref": 0.892,
+     "gain": 0.64,
+     "lag_min": 108
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.03,
+   "faults": []
+  },
+  {
+   "station": "WMPT",
+   "coverage": 1.0,
+   "N": 0.95,
+   "neighbor": "RPLP",
+   "neighbor_km": 15.2,
+   "neighbors": [
+    {
+     "station": "WCKV",
+     "km": 14.77,
+     "S": 0.948,
+     "r_ref": 0.994,
+     "gain": 0.97,
+     "lag_min": 30
+    },
+    {
+     "station": "RPLP",
+     "km": 15.2,
+     "S": 0.95,
+     "r_ref": 0.993,
+     "gain": 0.96,
+     "lag_min": 18
+    },
+    {
+     "station": "WHLH",
+     "km": 28.44,
+     "S": 0.87,
+     "r_ref": 0.964,
+     "gain": 0.94,
+     "lag_min": 6
+    },
+    {
+     "station": "HHMH",
+     "km": 34.32,
+     "S": 0.873,
+     "r_ref": 0.972,
+     "gain": 0.81,
+     "lag_min": 108
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "WNMV",
+   "coverage": 1.0,
+   "N": 0.872,
+   "neighbor": "VACB",
+   "neighbor_km": 7.38,
+   "neighbors": [
+    {
+     "station": "BCMV",
+     "km": 3.81,
+     "S": 0.821,
+     "r_ref": 0.938,
+     "gain": 0.78,
+     "lag_min": 42
+    },
+    {
+     "station": "LONV",
+     "km": 7.02,
+     "S": 0.801,
+     "r_ref": 0.921,
+     "gain": 0.76,
+     "lag_min": 60
+    },
+    {
+     "station": "VACB",
+     "km": 7.38,
+     "S": 0.872,
+     "r_ref": 0.942,
+     "gain": 0.77,
+     "lag_min": 24
+    },
+    {
+     "station": "VAWC",
+     "km": 10.28,
+     "S": 0.789,
+     "r_ref": 0.927,
+     "gain": 0.76,
+     "lag_min": 60
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.11,
+   "faults": []
+  },
+  {
+   "station": "WRDV",
+   "coverage": 1.0,
+   "N": 0.984,
+   "neighbor": "NPLC",
+   "neighbor_km": 3.0,
+   "neighbors": [
+    {
+     "station": "NPLC",
+     "km": 3.0,
+     "S": 0.984,
+     "r_ref": 0.999,
+     "gain": 0.99,
+     "lag_min": -6
+    },
+    {
+     "station": "NPSR",
+     "km": 5.25,
+     "S": 0.97,
+     "r_ref": 0.997,
+     "gain": 0.95,
+     "lag_min": -24
+    },
+    {
+     "station": "WRSV",
+     "km": 6.01,
+     "S": 0.935,
+     "r_ref": 0.984,
+     "gain": 1.0,
+     "lag_min": -24
+    },
+    {
+     "station": "NPHP",
+     "km": 15.42,
+     "S": 0.914,
+     "r_ref": 0.995,
+     "gain": 1.03,
+     "lag_min": 30
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.01,
+   "faults": []
+  },
+  {
+   "station": "WRSV",
+   "coverage": 0.98,
+   "N": 0.943,
+   "neighbor": "NPSR",
+   "neighbor_km": 3.0,
+   "neighbors": [
+    {
+     "station": "NPSR",
+     "km": 3.0,
+     "S": 0.943,
+     "r_ref": 0.987,
+     "gain": 0.93,
+     "lag_min": 0
+    },
+    {
+     "station": "WRDV",
+     "km": 6.01,
+     "S": 0.933,
+     "r_ref": 0.984,
+     "gain": 0.96,
+     "lag_min": 24
+    },
+    {
+     "station": "NPLC",
+     "km": 8.77,
+     "S": 0.933,
+     "r_ref": 0.986,
+     "gain": 0.96,
+     "lag_min": 18
+    },
+    {
+     "station": "NPHP",
+     "km": 21.18,
+     "S": 0.872,
+     "r_ref": 0.979,
+     "gain": 0.99,
+     "lag_min": 54
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.03,
+   "faults": []
+  },
+  {
+   "station": "WRVV",
+   "coverage": 0.98,
+   "N": 0.976,
+   "neighbor": "TPLD",
+   "neighbor_km": 13.1,
+   "neighbors": [
+    {
+     "station": "TPLD",
+     "km": 13.1,
+     "S": 0.976,
+     "r_ref": 0.999,
+     "gain": 1.01,
+     "lag_min": 0
+    },
+    {
+     "station": "YRCG",
+     "km": 24.09,
+     "S": 0.959,
+     "r_ref": 0.994,
+     "gain": 1.0,
+     "lag_min": -18
+    },
+    {
+     "station": "HRBT",
+     "km": 24.1,
+     "S": 0.941,
+     "r_ref": 0.985,
+     "gain": 1.02,
+     "lag_min": -12
+    },
+    {
+     "station": "HHMH",
+     "km": 24.6,
+     "S": 0.896,
+     "r_ref": 0.984,
+     "gain": 1.16,
+     "lag_min": -6
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": -0.01,
+   "faults": []
+  },
+  {
+   "station": "WSPV",
+   "coverage": 0.98,
+   "N": 0.922,
+   "neighbor": "PRLL",
+   "neighbor_km": 21.82,
+   "neighbors": [
+    {
+     "station": "PRLL",
+     "km": 21.82,
+     "S": 0.922,
+     "r_ref": 0.98,
+     "gain": 1.06,
+     "lag_min": -174
+    },
+    {
+     "station": "YRCG",
+     "km": 46.05,
+     "S": 0.901,
+     "r_ref": 0.99,
+     "gain": 1.13,
+     "lag_min": 114
+    },
+    {
+     "station": "HRBT",
+     "km": 57.27,
+     "S": 0.88,
+     "r_ref": 0.978,
+     "gain": 1.14,
+     "lag_min": 120
+    },
+    {
+     "station": "HRLY",
+     "km": 62.03,
+     "S": 0.824,
+     "r_ref": 0.944,
+     "gain": 1.19,
+     "lag_min": 126
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.06,
+   "faults": []
+  },
+  {
+   "station": "YRCG",
+   "coverage": 1.0,
+   "N": 0.949,
+   "neighbor": "HRBT",
+   "neighbor_km": 11.22,
+   "neighbors": [
+    {
+     "station": "HRBT",
+     "km": 11.22,
+     "S": 0.949,
+     "r_ref": 0.992,
+     "gain": 1.02,
+     "lag_min": 6
+    },
+    {
+     "station": "HRLY",
+     "km": 15.98,
+     "S": 0.863,
+     "r_ref": 0.962,
+     "gain": 1.07,
+     "lag_min": 12
+    },
+    {
+     "station": "HRCS",
+     "km": 18.02,
+     "S": 0.937,
+     "r_ref": 0.994,
+     "gain": 0.98,
+     "lag_min": 12
+    },
+    {
+     "station": "HREC",
+     "km": 18.55,
+     "S": 0.776,
+     "r_ref": 0.924,
+     "gain": 1.12,
+     "lag_min": -12
+    }
+   ],
+   "verdict": "ok",
+   "pinned": 0.0,
+   "jumps": 0,
+   "below": 0.0,
+   "above_ft": 0.02,
+   "faults": []
+  }
+ ]
+}

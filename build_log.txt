@@ -1,0 +1,140 @@
+thresholds: 69 stations with NWS flood categories, 45 with estimated ones; 0 gauges failed
+observations: 112 stations; none at 0
+reliability: ARPV departs (S 0.17 against RICV; no fault signature)
+reliability: FEDV departs (S 0.35 against RAPV; no fault signature)
+reliability: LENM departs (S 0.23 against DAHL; no fault signature)
+reliability: VALR departs (S 0.01 against USLN-X; no fault signature)
+reliability: flagged now ['VALR']
+petss: run 2026-12-12 06Z, 38 points for 112 stations
+etss: run 2026-12-12 06Z at 11 stations
+stofs2d: run 2026-12-12 00Z at 24 stations
+stofs3d: run 2026-12-11 12Z at 11 stations
+nwm_short: run 2026-12-12 06Z at 46 stations
+nwm_medium: run 2026-12-12 00Z at 46 stations
+cbofs: run 2026-12-12 06Z at 32 stations
+nws: run 2026-12-12 12Z at 38 stations
+psurge: 0 stations
+tidewatch: 36-hour forecasts for 30 stations
+cached scores: 2182677 rows, 224 runs; 127397 flood rows
+19 run tarballs to score
+skill: 2200982 scores from 225 runs; ready at 101 stations; picks off P-ETSS: {'ALEV 0-12': 'stormsense', 'ALEV 12-36': 'stormsense', 'ARPV 0-12': 'stormsense', 'ARPV 36-72': 'stormsense', 'AXTV 0-12': 'stormsense', 'AXTV 12-36': 'stormsense', 'AXTV 36-72': 'stormsense', 'BBIV 0-12': 'stormsense', 'BBIV 12-36': 'stormsense', 'BBIV 36-72': 'stormsense', 'BCMV 0-12': 'stormsense', 'BCMV 12-36': 'stormsense', 'BCMV 36-72': 'stormsense', 'BISH 0-12': 'stormsense', 'BISH 12-36': 'stormsense', 'BISH 36-72': 'stormsense', 'BKNV 0-12': 'stormsense', 'BKNV 12-36': 'nwm_medium', 'BKNV 36-72': 'nwm_medium', 'BLYV 0-12': 'stormsense', 'BLYV 12-36': 'stormsense', 'BLYV 36-72': 'stormsense', 'BMCV 0-12': 'stormsense', 'BMCV 12-36': 'stormsense', 'BMCV 36-72': 'stormsense', 'BRDH 0-12': 'stormsense', 'BRDH 12-36': 'cbofs', 'BRDH 36-72': 'stormsense', 'CBBT 0-12': 'stormsense', 'CBBT 12-36': 'stormsense', 'CBBT 36-72': 'stormsense', 'CHIV 0-12': 'stormsense', 'CHIV 12-36': 'stormsense', 'CHIV 36-72': 'stormsense', 'CHVM 12-36': 'nws', 'CHVM 36-72': 'stofs2d', 'CNRC 0-12': 'stormsense', 'CNRC 12-36': 'stormsense', 'CNRC 36-72': 'stormsense', 'CRSM 0-12': 'stormsense', 'CRSM 12-36': 'stormsense', 'CRSM 36-72': 'stormsense', 'DAHL 0-12': 'stormsense', 'DAHL 12-36': 'stormsense', 'DAHL 36-72': 'stormsense', 'DPCV 12-36': 'stormsense', 'DPCV 36-72': 'stormsense', 'ELGV 0-12': 'stormsense', 'ELGV 12-36': 'nws', 'ELGV 36-72': 'stormsense', 'ELZV 0-12': 'stormsense', 'ELZV 12-36': 'nws', 'ELZV 36-72': 'nws', 'EREV 0-12': 'stormsense', 'EREV 12-36': 'stormsense', 'EREV 36-72': 'stormsense', 'EZMV 0-12': 'stormsense', 'EZMV 12-36': 'stormsense', 'EZMV 36-72': 'stormsense', 'FEDV 0-12': 'stormsense', 'FEDV 12-36': 'stormsense', 'FEDV 36-72': 'stormsense', 'FTMV 0-12': 'stormsense', 'FTMV 12-36': 'stormsense', 'FTMV 36-72': 'nwm_medium', 'GTND 0-12': 'stormsense', 'GTND 12-36': 'stormsense', 'GTND 36-72': 'stormsense', 'HHMH 0-12': 'stormsense', 'HHMH 12-36': 'stormsense', 'HHMH 36-72': 'stormsense', 'HMNV 0-12': 'stormsense', 'HMNV 12-36': 'nwm_medium', 'HMNV 36-72': 'nwm_medium', 'HPKV 0-12': 'stormsense', 'HPKV 12-36': 'stormsense', 'HPKV 36-72': 'stormsense', 'HPPV 0-12': 'stormsense', 'HPPV 12-36': 'stormsense', 'HPPV 36-72': 'stormsense', 'HRBB 36-72': 'stormsense', 'HRBF 0-12': 'stormsense', 'HRBF 12-36': 'stormsense', 'HRBF 36-72': 'stormsense', 'HRBT 0-12': 'stormsense', 'HRBT 12-36': 'stormsense', 'HRBT 36-72': 'stormsense', 'HRCS 0-12': 'stormsense', 'HRCS 12-36': 'stormsense', 'HRCS 36-72': 'stormsense', 'HRDP 0-12': 'stormsense', 'HRDP 12-36': 'stormsense', 'HRDP 36-72': 'stormsense', 'HREC 0-12': 'stormsense', 'HREC 12-36': 'stormsense', 'HREC 36-72': 'stormsense', 'HRLY 0-12': 'stormsense', 'HRLY 12-36': 'stormsense', 'HRLY 36-72': 'stormsense', 'HRNW 0-12': 'stormsense', 'HRNW 12-36': 'stormsense', 'HRNW 36-72': 'stormsense', 'HRSP 0-12': 'stormsense', 'HRSP 12-36': 'stormsense', 'HRSP 36-72': 'stormsense', 'HRSW 0-12': 'stormsense', 'HRSW 12-36': 'stormsense', 'HRSW 36-72': 'stormsense', 'HRWC 0-12': 'stormsense', 'HRWC 12-36': 'stormsense', 'HRWC 36-72': 'stormsense', 'IHDM 0-12': 'stormsense', 'IHDM 12-36': 'stormsense', 'IHDM 36-72': 'stormsense', 'JLMV 0-12': 'stormsense', 'JLMV 12-36': 'stormsense', 'JLMV 36-72': 'stormsense', 'JPHV 0-12': 'stormsense', 'JPHV 12-36': 'nws', 'JPHV 36-72': 'stormsense', 'JSFV 0-12': 'stormsense', 'JSFV 12-36': 'stofs2d', 'JSFV 36-72': 'stofs2d', 'KIPT 0-12': 'stormsense', 'KIPT 12-36': 'stormsense', 'KIPT 36-72': 'stormsense', 'KMNV 0-12': 'stormsense', 'KMNV 12-36': 'stormsense', 'KMNV 36-72': 'stormsense', 'LABV 0-12': 'stormsense', 'LABV 12-36': 'stormsense', 'LABV 36-72': 'stormsense', 'LCEV 0-12': 'stormsense', 'LCEV 12-36': 'nws', 'LCEV 36-72': 'nws', 'LENM 0-12': 'stormsense', 'LENM 12-36': 'stormsense', 'LENM 36-72': 'stormsense', 'LEWI 0-12': 'stormsense', 'LEWI 12-36': 'stofs2d', 'LEWI 36-72': 'stofs2d', 'LHNV 0-12': 'nws', 'LHNV 12-36': 'nws', 'LHNV 36-72': 'nws', 'LONV 0-12': 'stormsense', 'LONV 12-36': 'stormsense', 'LONV 36-72': 'stormsense', 'LRBV 0-12': 'stormsense', 'LRBV 12-36': 'stormsense', 'LRBV 36-72': 'stormsense', 'LSPV 0-12': 'stofs2d', 'LTCV 0-12': 'stormsense', 'LTCV 12-36': 'stormsense', 'LTCV 36-72': 'stormsense', 'MNPT 0-12': 'stormsense', 'MNPT 12-36': 'stormsense', 'MNPT 36-72': 'stormsense', 'NMCV 0-12': 'stormsense', 'NMCV 12-36': 'stormsense', 'NMCV 36-72': 'nwm_medium', 'NMDV 0-12': 'stormsense', 'NMDV 12-36': 'stormsense', 'NMDV 36-72': 'stormsense', 'NPHP 0-12': 'stormsense', 'NPHP 12-36': 'stormsense', 'NPHP 36-72': 'stormsense', 'NPLC 0-12': 'stormsense', 'NPLC 12-36': 'stormsense', 'NPLC 36-72': 'stormsense', 'NPSC 0-12': 'stormsense', 'NPSC 12-36': 'stormsense', 'NPSK 0-12': 'stormsense', 'NPSK 12-36': 'stormsense', 'NPSK 36-72': 'stormsense', 'NPSR 0-12': 'stormsense', 'NPSR 12-36': 'stormsense', 'NPSR 36-72': 'stormsense', 'NRSV 0-12': 'stormsense', 'NRSV 12-36': 'stormsense', 'NRSV 36-72': 'stormsense', 'ONAV 0-12': 'stormsense', 'ONAV 12-36': 'stormsense', 'ONAV 36-72': 'stormsense', 'PCCV 36-72': 'stormsense', 'PRLL 0-12': 'stormsense', 'PRLL 12-36': 'stormsense', 'PRTV 0-12': 'stormsense', 'PRTV 12-36': 'stormsense', 'PRTV 36-72': 'stormsense', 'RAPV 0-12': 'stormsense', 'RAPV 12-36': 'stormsense', 'RAPV 36-72': 'stormsense', 'RESV 0-12': 'stormsense', 'RESV 12-36': 'stormsense', 'RESV 36-72': 'stormsense', 'RGIV 0-12': 'stormsense', 'RGIV 12-36': 'stormsense', 'RICV 0-12': 'stormsense', 'RICV 12-36': 'stormsense', 'RICV 36-72': 'stormsense', 'RPLP 0-12': 'stormsense', 'RPLP 12-36': 'stormsense', 'RPLP 36-72': 'stormsense', 'SAXV 0-12': 'stormsense', 'SAXV 12-36': 'stormsense', 'SAXV 36-72': 'stormsense', 'SGSM 0-12': 'stormsense', 'SGSM 12-36': 'stofs2d', 'SGSM 36-72': 'stofs2d', 'SLIM 0-12': 'stormsense', 'SLIM 12-36': 'stormsense', 'SLIM 36-72': 'stormsense', 'SLRV 36-72': 'stormsense', 'SMSV 0-12': 'stormsense', 'SMSV 12-36': 'stormsense', 'SMSV 36-72': 'stormsense', 'SWPT 0-12': 'stormsense', 'SWPT 12-36': 'stormsense', 'SWPT 36-72': 'stormsense', 'THAV 0-12': 'stormsense', 'THAV 12-36': 'stormsense', 'THAV 36-72': 'nwm_medium', 'TPLD 0-12': 'stormsense', 'TPLD 12-36': 'stormsense', 'TPLD 36-72': 'stormsense', 'USLN-X 0-12': 'stormsense', 'USLN-X 12-36': 'stormsense', 'VACB 0-12': 'stormsense', 'VACB 12-36': 'stormsense', 'VACB 36-72': 'stormsense', 'VACL 0-12': 'stormsense', 'VACL 12-36': 'stormsense', 'VALI 0-12': 'stormsense', 'VALI 12-36': 'stormsense', 'VALI 36-72': 'stormsense', 'VALM 0-12': 'stormsense', 'VALM 12-36': 'stormsense', 'VALM 36-72': 'stormsense', 'VASP 0-12': 'stormsense', 'VASP 12-36': 'stormsense', 'VASP 36-72': 'stormsense', 'VAWC 0-12': 'stormsense', 'VAWC 12-36': 'stormsense', 'VAWC 36-72': 'stormsense', 'VIMS 0-12': 'stormsense', 'VIMS 12-36': 'stormsense', 'VIMS 36-72': 'stormsense', 'WACH 0-12': 'stormsense', 'WACH 12-36': 'nws', 'WADC 0-12': 'stormsense', 'WADC 12-36': 'stormsense', 'WADC 36-72': 'stormsense', 'WCKV 0-12': 'stormsense', 'WCKV 12-36': 'stormsense', 'WCKV 36-72': 'stormsense', 'WHLH 0-12': 'stormsense', 'WHLH 12-36': 'stormsense', 'WHLH 36-72': 'stormsense', 'WMPT 0-12': 'stormsense', 'WMPT 12-36': 'stormsense', 'WMPT 36-72': 'stormsense', 'WNMV 0-12': 'stormsense', 'WNMV 12-36': 'stormsense', 'WNMV 36-72': 'stormsense', 'WRDV 0-12': 'stormsense', 'WRDV 12-36': 'stormsense', 'WRDV 36-72': 'stormsense', 'WRSV 0-12': 'stormsense', 'WRSV 12-36': 'stormsense', 'WRSV 36-72': 'stormsense', 'WRVV 0-12': 'stormsense', 'WRVV 12-36': 'stormsense', 'WRVV 36-72': 'stormsense', 'WSPV 0-12': 'stormsense', 'WSPV 12-36': 'nws', 'WSPV 36-72': 'stormsense', 'YRCG 0-12': 'stormsense', 'YRCG 12-36': 'stormsense', 'YRCG 36-72': 'stormsense'}
+corrector: 31 archived runs
+fore72 history: 179 runs
+uncertainty: 8926 verified forecasts
+  ALEV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'petss'}; cone own errors
+  ARPV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'petss', '36-72': 'stormsense'}; cone own errors
+  AXTV: 9 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  BBIV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  BCMV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  BISH: 11 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  BKNV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'nwm_medium', '36-72': 'nwm_medium'}; cone own errors
+  BLDM: tide carried over from GTND (29.9 days of record, 96% of the tidal variance)
+  BLDM: 5 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  BLYV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  BMCV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  BPAD: 6 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  BRDH: 4 members; guidance {'0-12': 'stormsense', '12-36': 'cbofs', '36-72': 'stormsense'}; cone own errors
+  CBBT: 10 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  CHIV: 7 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  CHVM: 10 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  CNRC: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  CRAM: 4 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  CRSM: 7 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  DAHL: 9 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  DPCV: 3 members; guidance {'0-12': 'petss', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  ELGV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'nws', '36-72': 'stormsense'}; cone own errors
+  ELZV: 7 members; guidance {'0-12': 'stormsense', '12-36': 'nws', '36-72': 'nws'}; cone own errors
+  EREV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  EZMV: 8 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  FEDV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  FTMV: 10 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'nwm_medium'}; cone own errors
+  GTND: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HHMH: tide carried over from WRVV (23.9 days of record, 94% of the tidal variance)
+  HHMH: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HMNV: 7 members; guidance {'0-12': 'stormsense', '12-36': 'nwm_medium', '36-72': 'nwm_medium'}; cone own errors
+  HPKV: 9 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HPPV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRBB: 3 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'stormsense'}; cone own errors
+  HRBF: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRBT: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRCS: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRDP: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HREC: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRLY: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRNW: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRSP: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRSW: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  HRWC: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  IHDM: 7 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  JLMV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  JPHV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'nws', '36-72': 'stormsense'}; cone own errors
+  JSFV: 9 members; guidance {'0-12': 'stormsense', '12-36': 'stofs2d', '36-72': 'stofs2d'}; cone own errors
+  KIPT: 11 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  KMNV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  LABV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  LCEV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'nws', '36-72': 'nws'}; cone own errors
+  LENM: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  LEWI: 11 members; guidance {'0-12': 'stormsense', '12-36': 'stofs2d', '36-72': 'stofs2d'}; cone own errors
+  LHNV: 8 members; guidance {'0-12': 'nws', '12-36': 'nws', '36-72': 'nws'}; cone own errors
+  LONV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  LRBV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  LSPV: 7 members; guidance {'0-12': 'stofs2d', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  LTCV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  MNPT: 8 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  NMCV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'nwm_medium'}; cone own errors
+  NMDV: 8 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  NPHP: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  NPLC: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  NPSC: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'petss'}; cone own errors
+  NPSK: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  NPSR: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  NRSV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  NSWV: 8 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  ONAV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  PCCV: 3 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'stormsense'}; cone own errors
+  PRLL: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'petss'}; cone own errors
+  PRTV: 7 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  RAPV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  RESV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  RGIV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'petss'}; cone own errors
+  RICV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  RPLP: tide carried over from WCKV (24.7 days of record, 90% of the tidal variance)
+  RPLP: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  SAXV: 8 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  SGSM: 8 members; guidance {'0-12': 'stormsense', '12-36': 'stofs2d', '36-72': 'stofs2d'}; cone own errors
+  SLIM: 10 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  SLRV: 3 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'stormsense'}; cone own errors
+  SMSV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  SWPT: 11 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  THAV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'nwm_medium'}; cone own errors
+  TPLD: tide carried over from WRVV (24.8 days of record, 96% of the tidal variance)
+  TPLD: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  USAR: 5 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  USBB: 6 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  USCB: 8 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  USLN-X: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'petss'}; cone own errors
+  USNR: 8 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  USSC: 9 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  VACB: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  VACL: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'petss'}; cone own errors
+  VALI: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  VALM: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  VALR: sensor flagged since 2026-11-29 00:00Z; forecast from tide and guidance only
+  VALR: 2 members; guidance {'0-12': 'petss', '12-36': 'petss', '36-72': 'petss'}; cone own errors
+  VASP: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  VAWC: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  VIMS: 10 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WACH: 8 members; guidance {'0-12': 'stormsense', '12-36': 'nws', '36-72': 'petss'}; cone own errors
+  WADC: 10 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WCKV: 6 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WHLH: tide carried over from WRVV (24.9 days of record, 86% of the tidal variance)
+  WHLH: 4 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WMPT: 10 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WNMV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WRDV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WRSV: 3 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WRVV: 8 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+  WSPV: 4 members; guidance {'0-12': 'stormsense', '12-36': 'nws', '36-72': 'stormsense'}; cone own errors
+  YRCG: 11 members; guidance {'0-12': 'stormsense', '12-36': 'stormsense', '36-72': 'stormsense'}; cone own errors
+former names: 588 files written under the ids renamed on 2026-11-29
+built 109 stations; missing 3; archive ensemble_2026-12-12T12Z.tar.gz (55628 KB)
