@@ -1,0 +1,1123 @@
+{
+ "updated": "2027-01-02 12:20 UTC",
+ "cycle": "2027-01-02T12Z",
+ "obs_basis": "stormsense",
+ "runs": {
+  "stofs2d": "2027-01-02T00:00Z",
+  "stofs3d": "2027-01-01T12:00Z",
+  "nwm_short": "2027-01-02T06:00Z",
+  "nwm_medium": "2027-01-02T00:00Z",
+  "cbofs": "2027-01-02T06:00Z",
+  "nws": "2027-01-02T11:54Z",
+  "psurge": null,
+  "petss": "2027-01-02T06Z",
+  "etss": "2027-01-02T06Z"
+ },
+ "guidance_setting": {
+  "mode": "adaptive"
+ },
+ "stations": {
+  "ALEV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:01652545",
+   "chances": {
+    "action": 0.038,
+    "minor": 0.011,
+    "moderate": 0.004,
+    "major": 0.003
+   }
+  },
+  "ARPV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:ARPV2",
+   "chances": {
+    "action": 1.0,
+    "minor": 0.999
+   }
+  },
+  "AXTV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS official forecast 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0165258890",
+   "chances": {
+    "action": 0.911,
+    "minor": 0.316,
+    "moderate": 0.082,
+    "major": 0.014
+   }
+  },
+  "BBIV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:BBIV2",
+   "chances": {
+    "action": 0.994,
+    "minor": 0.981,
+    "moderate": 0.388,
+    "major": 0.067
+   }
+  },
+  "BCMV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:02042928",
+   "chances": {
+    "action": 0.601,
+    "minor": 0.178,
+    "moderate": 0.038,
+    "major": 0.018
+   }
+  },
+  "BISH": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8571421",
+   "chances": {
+    "action": 0.864,
+    "minor": 0.689,
+    "moderate": 0.331,
+    "major": 0.149
+   }
+  },
+  "BKNV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0167862550",
+   "chances": {
+    "action": 0.934,
+    "minor": 0.544,
+    "moderate": 0.113,
+    "major": 0.028
+   }
+  },
+  "BLDM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, NWS P-ETSS 12-36 h, NWM coastal (medium range) 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:BLDM2",
+   "chances": {
+    "action": 0.264,
+    "minor": 0.075,
+    "moderate": 0.029,
+    "major": 0.016
+   }
+  },
+  "BLYV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204288905",
+   "chances": {
+    "action": 0.978,
+    "minor": 0.815,
+    "moderate": 0.164,
+    "major": 0.03
+   }
+  },
+  "BMCV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204288539",
+   "chances": {
+    "action": 0.995,
+    "minor": 0.975,
+    "moderate": 0.527,
+    "major": 0.063
+   }
+  },
+  "BPAD": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:BPAD2",
+   "chances": {
+    "action": 0.113,
+    "minor": 0.067,
+    "moderate": 0.019,
+    "major": 0.012
+   }
+  },
+  "BRDH": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "thredds:https://tds.vims.edu/thredds/dodsC/daveAll/drf/Tidewatch/BRDH.nc",
+   "chances": {
+    "action": 0.995,
+    "minor": 0.982,
+    "moderate": 0.485,
+    "major": 0.108
+   }
+  },
+  "CBBT": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8638901",
+   "chances": {
+    "action": 0.959,
+    "minor": 0.656,
+    "moderate": 0.279,
+    "major": 0.121
+   }
+  },
+  "CCHV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:CCHV2",
+   "chances": {
+    "action": 0.989,
+    "minor": 0.913,
+    "moderate": 0.512,
+    "major": 0.1
+   }
+  },
+  "CHIV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:CHIV2",
+   "chances": {
+    "action": 0.993,
+    "minor": 0.713,
+    "moderate": 0.312,
+    "major": 0.054
+   }
+  },
+  "CHVM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, NWS official forecast 12-36 h, NWS official forecast 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:CHVM2",
+   "chances": {
+    "action": 0.787,
+    "minor": 0.185,
+    "moderate": 0.052,
+    "major": 0.031
+   }
+  },
+  "CNRC": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:6b097ffa-6db1-4a73-a87d-44acd7c422a8",
+   "chances": {
+    "action": 0.071,
+    "minor": 0.032,
+    "moderate": 0.02,
+    "major": 0.012
+   }
+  },
+  "CRAM": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "gsdash:2d4b9e98-b49a-4785-9762-e06698a64abc",
+   "chances": {
+    "action": 0.964,
+    "minor": 0.737,
+    "moderate": 0.172,
+    "major": 0.025
+   }
+  },
+  "CRSM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:01485755",
+   "chances": {
+    "action": 0.836,
+    "minor": 0.429,
+    "moderate": 0.187,
+    "major": 0.04
+   }
+  },
+  "DAHL": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8635027",
+   "chances": {
+    "action": 0.89,
+    "minor": 0.469,
+    "moderate": 0.049,
+    "major": 0.014
+   }
+  },
+  "DPCV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:DPCV2",
+   "chances": {
+    "action": 0.988,
+    "minor": 0.95,
+    "moderate": 0.281,
+    "major": 0.042
+   }
+  },
+  "ELGV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:ELGV2",
+   "chances": {
+    "action": 0.994,
+    "minor": 0.976,
+    "moderate": 0.365,
+    "major": 0.061
+   }
+  },
+  "ELZV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:02042893",
+   "chances": {
+    "action": 0.984,
+    "minor": 0.868,
+    "moderate": 0.187,
+    "major": 0.034
+   }
+  },
+  "EREV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204288721",
+   "chances": {
+    "action": 0.5,
+    "minor": 0.214,
+    "moderate": 0.043,
+    "major": 0.021
+   }
+  },
+  "EZMV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204288831",
+   "chances": {
+    "action": 0.981,
+    "minor": 0.809,
+    "moderate": 0.161,
+    "major": 0.032
+   }
+  },
+  "FEDV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:FEDV2",
+   "chances": {
+    "action": 0.099,
+    "minor": 0.027,
+    "moderate": 0.001,
+    "major": 0.001
+   }
+  },
+  "FTMV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204289994",
+   "chances": {
+    "action": 0.99,
+    "minor": 0.924,
+    "moderate": 0.231,
+    "major": 0.039
+   }
+  },
+  "GTND": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, NWS official forecast 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:GTND2",
+   "chances": {
+    "action": 0.419,
+    "minor": 0.201,
+    "moderate": 0.047,
+    "major": 0.011
+   }
+  },
+  "HHMH": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:6b6b0970-a726-469d-b585-a114a26b2277",
+   "chances": {
+    "action": 0.983,
+    "minor": 0.838,
+    "moderate": 0.327,
+    "major": 0.077
+   }
+  },
+  "HMNV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204289985",
+   "chances": {
+    "action": 0.99,
+    "minor": 0.924,
+    "moderate": 0.245,
+    "major": 0.04
+   }
+  },
+  "HPKV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS official forecast 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:HPKV2",
+   "chances": {
+    "action": 0.005,
+    "minor": 0.004,
+    "moderate": 0.002,
+    "major": 0.001
+   }
+  },
+  "HPPV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:HPPV2",
+   "chances": {
+    "action": 0.266,
+    "minor": 0.027,
+    "moderate": 0.02,
+    "major": 0.011
+   }
+  },
+  "HRBB": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:1ea90435-ae05-476e-94e0-3816851b7e4d",
+   "chances": {
+    "action": 0.986,
+    "minor": 0.932,
+    "moderate": 0.245,
+    "major": 0.048
+   }
+  },
+  "HRBF": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:fc1d71ac-2e7d-4ba4-9b3f-a29521e61291",
+   "chances": {
+    "action": 0.989,
+    "minor": 0.866,
+    "moderate": 0.261,
+    "major": 0.033
+   }
+  },
+  "HRBT": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:03fc214f-9ddc-4ec6-912c-47787c778018",
+   "chances": {
+    "action": 0.934,
+    "minor": 0.554,
+    "moderate": 0.169,
+    "major": 0.036
+   }
+  },
+  "HRCS": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:5aa9c199-bf00-45bf-a8e7-5a9048ddb879",
+   "chances": {
+    "action": 0.51,
+    "minor": 0.321,
+    "moderate": 0.094,
+    "major": 0.028
+   }
+  },
+  "HRDP": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:17249218-a098-4c92-8d72-5174603ab077",
+   "chances": {
+    "action": 0.825,
+    "minor": 0.406,
+    "moderate": 0.046,
+    "major": 0.021
+   }
+  },
+  "HREC": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:3d9cbfcf-db18-4f82-a872-fd47c363e127",
+   "chances": {
+    "action": 0.996,
+    "minor": 0.988,
+    "moderate": 0.547,
+    "major": 0.137
+   }
+  },
+  "HRLY": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:191520b5-adba-43ca-b484-06ed4f5de05c",
+   "chances": {
+    "action": 0.989,
+    "minor": 0.895,
+    "moderate": 0.309,
+    "major": 0.076
+   }
+  },
+  "HRNW": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:22873c99-6d17-4d8e-b959-b4b7331e7211",
+   "chances": {
+    "action": 0.992,
+    "minor": 0.95,
+    "moderate": 0.376,
+    "major": 0.089
+   }
+  },
+  "HRSP": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:7ab0c057-f340-4cbe-9172-5f2f1dd287f8",
+   "chances": {
+    "action": 0.991,
+    "minor": 0.973,
+    "moderate": 0.357,
+    "major": 0.071
+   }
+  },
+  "HRSW": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:c213b458-6386-4392-a810-486bdd90df3b",
+   "chances": {
+    "action": 0.992,
+    "minor": 0.951,
+    "moderate": 0.4,
+    "major": 0.068
+   }
+  },
+  "HRWC": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:564b1410-4e4a-42cb-9f09-142e9dfa2df7",
+   "chances": {
+    "action": 0.995,
+    "minor": 0.964,
+    "moderate": 0.428,
+    "major": 0.083
+   }
+  },
+  "IHDM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:01655480",
+   "chances": {
+    "action": 0.053,
+    "minor": 0.029,
+    "moderate": 0.018,
+    "major": 0.009
+   }
+  },
+  "JLMV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:JLMV2",
+   "chances": {
+    "action": 0.979,
+    "minor": 0.814,
+    "moderate": 0.391,
+    "major": 0.066
+   }
+  },
+  "JPHV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:JPHV2",
+   "chances": {
+    "action": 0.996,
+    "minor": 0.979,
+    "moderate": 0.444,
+    "major": 0.083
+   }
+  },
+  "JSFV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:02042770",
+   "chances": {
+    "action": 0.98,
+    "minor": 0.829,
+    "moderate": 0.417,
+    "major": 0.177
+   }
+  },
+  "KIPT": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8632200",
+   "chances": {
+    "action": 0.983,
+    "minor": 0.835,
+    "moderate": 0.394,
+    "major": 0.171
+   }
+  },
+  "KMNV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:KMNV2",
+   "chances": {
+    "action": 0.999,
+    "minor": 0.997,
+    "moderate": 0.952,
+    "major": 0.287
+   }
+  },
+  "LABV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:01679024",
+   "chances": {
+    "action": 0.636,
+    "minor": 0.287,
+    "moderate": 0.048,
+    "major": 0.022
+   }
+  },
+  "LCEV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:LCEV2",
+   "chances": {
+    "action": 0.987,
+    "minor": 0.918,
+    "moderate": 0.524,
+    "major": 0.094
+   }
+  },
+  "LENM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:LENM2",
+   "chances": {
+    "action": 0.038,
+    "minor": 0.015,
+    "moderate": 0.008,
+    "major": 0.004
+   }
+  },
+  "LEWI": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NOAA STOFS-2D-Global 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8635750",
+   "chances": {
+    "action": 0.984,
+    "minor": 0.832,
+    "moderate": 0.423,
+    "major": 0.192
+   }
+  },
+  "LHNV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204292275",
+   "chances": {
+    "action": 0.991,
+    "minor": 0.935,
+    "moderate": 0.549,
+    "major": 0.234
+   }
+  },
+  "LONV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204293125",
+   "chances": {
+    "action": 0.175,
+    "minor": 0.035,
+    "moderate": 0.019,
+    "major": 0.013
+   }
+  },
+  "LRBV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204297575",
+   "chances": {
+    "action": 0.922,
+    "minor": 0.038,
+    "moderate": 0.018,
+    "major": 0.009
+   }
+  },
+  "LSPV": {
+   "guidance": "Forecast guidance: NOAA STOFS-2D-Global 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:LSPV2",
+   "chances": {
+    "action": 0.135,
+    "minor": 0.039,
+    "moderate": 0.022,
+    "major": 0.013
+   }
+  },
+  "LTCV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204295505",
+   "chances": {
+    "action": 0.989,
+    "minor": 0.791,
+    "moderate": 0.383,
+    "major": 0.034
+   }
+  },
+  "LTCV-X": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "archive:floodvision/USLN-X",
+   "chances": {
+    "action": 0.997,
+    "minor": 0.962,
+    "moderate": 0.702,
+    "major": 0.062
+   }
+  },
+  "MNPT": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8639348",
+   "chances": {
+    "action": 0.982,
+    "minor": 0.809,
+    "moderate": 0.171,
+    "major": 0.033
+   }
+  },
+  "NMCV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0167892964",
+   "chances": {
+    "action": 0.979,
+    "minor": 0.794,
+    "moderate": 0.158,
+    "major": 0.031
+   }
+  },
+  "NMDV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:02042822",
+   "chances": {
+    "action": 0.87,
+    "minor": 0.468,
+    "moderate": 0.043,
+    "major": 0.02
+   }
+  },
+  "NPHP": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:1734ddfb-238e-4ca4-8f88-e6cc0e581b86",
+   "chances": {
+    "action": 0.976,
+    "minor": 0.773,
+    "moderate": 0.359,
+    "major": 0.063
+   }
+  },
+  "NPLC": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:a7ceb5f0-4de2-4553-8eb9-9f54f44ba179",
+   "chances": {
+    "action": 0.587,
+    "minor": 0.266,
+    "moderate": 0.031,
+    "major": 0.023
+   }
+  },
+  "NPSC": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:63ff276a-66bb-4a6e-9d41-86d9a86ae71f",
+   "chances": {
+    "action": 0.924,
+    "minor": 0.531,
+    "moderate": 0.231,
+    "major": 0.039
+   }
+  },
+  "NPSK": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:b1ad663a-adac-4b01-9907-8f2e96007c73",
+   "chances": {
+    "action": 0.402,
+    "minor": 0.171,
+    "moderate": 0.035,
+    "major": 0.019
+   }
+  },
+  "NPSR": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:57e2d40c-8c4f-491a-8ec8-f446325edbf8",
+   "chances": {
+    "action": 0.841,
+    "minor": 0.368,
+    "moderate": 0.041,
+    "major": 0.021
+   }
+  },
+  "NRSV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:NRSV2",
+   "chances": {
+    "action": 0.273,
+    "minor": 0.118,
+    "moderate": 0.03,
+    "major": 0.018
+   }
+  },
+  "NSWV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:01484812",
+   "chances": {
+    "action": 0.987,
+    "minor": 0.871,
+    "moderate": 0.489,
+    "major": 0.097
+   }
+  },
+  "ONAV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:ONAV2",
+   "chances": {
+    "action": 0.414,
+    "minor": 0.186,
+    "moderate": 0.038,
+    "major": 0.02
+   }
+  },
+  "PCCV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:PCCV2",
+   "chances": {
+    "action": 0.992,
+    "minor": 0.954,
+    "moderate": 0.29,
+    "major": 0.045
+   }
+  },
+  "PRLL": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "gsdash:d3906d8a-46a1-423b-8e12-dc37022b8cef",
+   "chances": {
+    "action": 0.994,
+    "minor": 0.97,
+    "moderate": 0.43,
+    "major": 0.094
+   }
+  },
+  "PRTV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:PRTV2",
+   "chances": {
+    "action": 0.791,
+    "minor": 0.584,
+    "moderate": 0.279,
+    "major": 0.126
+   }
+  },
+  "RAPV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:RAPV2",
+   "chances": {
+    "action": 0.901,
+    "minor": 0.505,
+    "moderate": 0.234,
+    "major": 0.11
+   }
+  },
+  "RESV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:RESV2",
+   "chances": {
+    "action": 0.989,
+    "minor": 0.914,
+    "moderate": 0.235,
+    "major": 0.038
+   }
+  },
+  "RGIV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:eb680231-b2a3-4fca-892f-8e1e2d432c83",
+   "chances": {
+    "action": 0.992,
+    "minor": 0.977,
+    "moderate": 0.474,
+    "major": 0.104
+   }
+  },
+  "RICV": {
+   "guidance": "Forecast guidance: NWS official forecast 0-12 h, NWS official forecast 12-36 h, NWS official forecast 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:02037705",
+   "chances": {
+    "action": 0.079,
+    "minor": 0.038,
+    "moderate": 0.001,
+    "major": 0.001
+   }
+  },
+  "RPLP": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, NWS P-ETSS 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:cab7c83e-3c89-42e5-a3ef-b7dd102d2ac9",
+   "chances": {
+    "action": 0.973,
+    "minor": 0.734,
+    "moderate": 0.332,
+    "major": 0.127
+   }
+  },
+  "SAXV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:SAXV2",
+   "chances": {
+    "action": 0.871,
+    "minor": 0.455,
+    "moderate": 0.095,
+    "major": 0.027
+   }
+  },
+  "SGSM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:SGSM2",
+   "chances": {
+    "action": 0.957,
+    "minor": 0.283,
+    "moderate": 0.138,
+    "major": 0.033
+   }
+  },
+  "SLIM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8577330",
+   "chances": {
+    "action": 0.923,
+    "minor": 0.513,
+    "moderate": 0.124,
+    "major": 0.03
+   }
+  },
+  "SLRV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:SLRV2",
+   "chances": {
+    "action": 0.913,
+    "minor": 0.502,
+    "moderate": 0.221,
+    "major": 0.04
+   }
+  },
+  "SMSV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS official forecast 12-36 h, NWS official forecast 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:SMSV2",
+   "chances": {
+    "action": 0.953,
+    "minor": 0.888,
+    "moderate": 0.494,
+    "major": 0.215
+   }
+  },
+  "SWPT": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8638610",
+   "chances": {
+    "action": 0.988,
+    "minor": 0.89,
+    "moderate": 0.203,
+    "major": 0.038
+   }
+  },
+  "THAV": {
+   "guidance": "Forecast guidance: NWM coastal (medium range) 0-12 h, NWM coastal (medium range) 12-36 h, NWM coastal (medium range) 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204291317",
+   "chances": {
+    "action": 0.277,
+    "minor": 0.116,
+    "moderate": 0.04,
+    "major": 0.029
+   }
+  },
+  "TPLD": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:9c7de60d-6708-492a-a525-27afd85b7ab4",
+   "chances": {
+    "action": 0.661,
+    "minor": 0.41,
+    "moderate": 0.1,
+    "major": 0.033
+   }
+  },
+  "USAR": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:01485755",
+   "chances": {
+    "action": 0.925,
+    "minor": 0.538,
+    "moderate": 0.248,
+    "major": 0.05
+   }
+  },
+  "USBB": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:0204300267",
+   "chances": {
+    "action": 0.105,
+    "minor": 0.065,
+    "moderate": 0.038,
+    "major": 0.034
+   }
+  },
+  "USCB": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "same gauge: CHIV (nwps:CHIV2)",
+   "chances": {
+    "action": 0.997,
+    "minor": 0.956,
+    "moderate": 0.641,
+    "major": 0.131
+   }
+  },
+  "USNR": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "same gauge: NMDV (nwis:02042822)",
+   "chances": {
+    "action": 0.975,
+    "minor": 0.875,
+    "moderate": 0.086,
+    "major": 0.025
+   }
+  },
+  "USSC": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "same gauge: SAXV (nwps:SAXV2)",
+   "chances": {
+    "action": 0.918,
+    "minor": 0.529,
+    "moderate": 0.111,
+    "major": 0.027
+   }
+  },
+  "VACB": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:f227ea72-d86a-425c-a7d7-6108127c58cb",
+   "chances": {
+    "action": 0.204,
+    "minor": 0.084,
+    "moderate": 0.028,
+    "major": 0.015
+   }
+  },
+  "VACL": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:4f04e77b-7aed-4638-b287-ff3977417a0c",
+   "chances": {
+    "action": 0.928,
+    "minor": 0.281,
+    "moderate": 0.067,
+    "major": 0.019
+   }
+  },
+  "VALI": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:6bbfb25d-b347-4a09-b6e7-0287a4ad4eed",
+   "chances": {
+    "action": 0.121,
+    "minor": 0.029,
+    "moderate": 0.013,
+    "major": 0.007
+   }
+  },
+  "VALM": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:032aa876-ca31-4341-ae96-6008f8bb1e13",
+   "chances": {
+    "action": 0.994,
+    "minor": 0.977,
+    "moderate": 0.353,
+    "major": 0.062
+   }
+  },
+  "VALR": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, NWS P-ETSS 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:dc911e6c-f347-4367-b5be-ab1af3f823f0",
+   "chances": {
+    "action": 1.0,
+    "minor": 0.999,
+    "moderate": 0.997,
+    "major": 0.572
+   }
+  },
+  "VASP": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:eb22983a-c7da-41a9-99d1-4abc64980e99",
+   "chances": {
+    "action": 0.328,
+    "minor": 0.137,
+    "moderate": 0.028,
+    "major": 0.018
+   }
+  },
+  "VAWC": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:88b38d4a-a0dc-483f-aab4-1ad6b6b442f4",
+   "chances": {
+    "action": 0.29,
+    "minor": 0.097,
+    "moderate": 0.03,
+    "major": 0.017
+   }
+  },
+  "VIMS": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "stand-in: YRCG (coops:8637689)",
+   "chances": {
+    "action": 0.859,
+    "minor": 0.441,
+    "moderate": 0.2,
+    "major": 0.089
+   }
+  },
+  "WACH": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8631044",
+   "chances": {
+    "action": 0.982,
+    "minor": 0.856,
+    "moderate": 0.187,
+    "major": 0.08
+   }
+  },
+  "WADC": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, NWS official forecast 12-36 h, NWS official forecast 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8594900",
+   "chances": {
+    "action": 0.713,
+    "minor": 0.127,
+    "moderate": 0.025,
+    "major": 0.019
+   }
+  },
+  "WCKV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, NWM coastal (medium range) 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:WCKV2 to 2026-12-24T14:15Z, then vdem:GWYNNS_ISLAND_PUBLIC_BOAT_RAMP",
+   "chances": {
+    "action": 0.997,
+    "minor": 0.991,
+    "moderate": 0.936,
+    "major": 0.57
+   }
+  },
+  "WHLH": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, NWS P-ETSS 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "vdem:4b4cdb38-6a4f-4ce0-bd21-5e229c345559",
+   "chances": {
+    "action": 0.975,
+    "minor": 0.756,
+    "moderate": 0.305,
+    "major": 0.077
+   }
+  },
+  "WMPT": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8636580",
+   "chances": {
+    "action": 0.974,
+    "minor": 0.686,
+    "moderate": 0.343,
+    "major": 0.162
+   }
+  },
+  "WNMV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwis:02043155",
+   "chances": {
+    "action": 0.103,
+    "minor": 0.034,
+    "moderate": 0.018,
+    "major": 0.011
+   }
+  },
+  "WRDV": {
+   "guidance": "Forecast guidance: NWS P-ETSS 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:WRDV2 to 2026-12-28T00:42Z, then vdem:6db30261-8dda-49d9-94e1-0f73c14f3005",
+   "chances": {
+    "action": 0.965,
+    "minor": 0.689,
+    "moderate": 0.319,
+    "major": 0.054
+   }
+  },
+  "WRSV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:WRSV2 to 2026-12-28T06:48Z, then vdem:fbc1e0f7-f671-40f0-80fb-5ffeb52fc17b",
+   "chances": {
+    "action": 0.3,
+    "minor": 0.125,
+    "moderate": 0.025,
+    "major": 0.015
+   }
+  },
+  "WRVV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:WRVV2",
+   "chances": {
+    "action": 0.771,
+    "minor": 0.367,
+    "moderate": 0.075,
+    "major": 0.024
+   }
+  },
+  "WSPV": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, NWS official forecast 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "nwps:WSPV2",
+   "chances": {
+    "action": 0.99,
+    "minor": 0.952,
+    "moderate": 0.292,
+    "major": 0.05
+   }
+  },
+  "YRCG": {
+   "guidance": "Forecast guidance: StormSense model 0-12 h, StormSense model 12-36 h, StormSense model 36-72 h (adaptive pick by recent skill) on the StormSense m30 tide",
+   "observations": "coops:8637689",
+   "chances": {
+    "action": 0.858,
+    "minor": 0.441,
+    "moderate": 0.2,
+    "major": 0.089
+   }
+  }
+ },
+ "missing": {
+  "RDIV": "no observations since 2026-12-07 20:30Z",
+  "VAPH": "vdem:7191bc9e-7140-4e1b-bb63-051982954a40: not on VDEM's map"
+ }
+}
